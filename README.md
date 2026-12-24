@@ -9,6 +9,8 @@ cms_system 與 games 累積的技能與學習筆記集中在這裡，共 69 個�
 | 官網 | [mootech_website](projects/mootech_website.md) |
 | 監控入口 | [informatica-administrator](projects/informatica-administrator.md) |
 | 遊戲 | [games](projects/games.md) |
+| 夢想成真創業所 | [dream-makers-studio](projects/dream-makers-studio.md) |
+| populove | [populove](projects/populove.md) |
 
 [技能總索引](INDEX.md)　·　[設計學習筆記](NOTES.md)　·　[遊戲經驗總表](notes/games/USAGE.md)　·　[CMS 活動經驗](INDEX.md#cms-活動經驗筆記)　·　[來源與授權](SOURCES.md)
 

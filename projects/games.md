@@ -1,0 +1,21 @@
+# games
+
+適用：《記憶水晶》《勇氣超人》《無盡之戰》《星之旅途》與新作的新頁面、新元件、換主題、改版、新動效、新美術需求。
+先看：該遊戲最新交接、已核准的基準圖與 [採用鐵則](../notes/games/ADOPTION.md)。已定案的沿用。
+關鍵一刻怎麼想：玩家按下後最在意哪一刻，例如命中或揭曉。
+界線：遊戲專用的技能、收件與逐作紀錄仍在 games 的 game-library，先用它的查詢指令找，再看這裡。
+
+「可用筆記」的編號見 [學習筆記](../NOTES.md)。
+
+| 要做的事 | 先讀 | 可用筆記 |
+|---|---|---|
+| 角色設計、三視圖 | [E14 三視圖](../notes/games/handoffs/2026-12-22-t-pose.md)、[E42 法線參考](../notes/games/handoffs/2026-12-23-library-cel-normal-reference.md) | N01 N14 |
+| 招式、命中、首領演出 | [E44 證據式製作](../notes/games/handoffs/2026-12-24-library-mengto-method.md)、[game-feel](../skills/game-feel/SKILL.md)、[evidence-method](../skills/ui-craft/references/evidence-method.md) | N03 N04 N05 N06 |
+| 抽卡、開箱、結算 | [E44 證據式製作](../notes/games/handoffs/2026-12-24-library-mengto-method.md)、[game-ui-art](../skills/ui-craft/references/game-ui-art.md) | N04 N05 N06 N20 |
+| 場景、材質、光影 | [threejs-materials-lighting](../skills/threejs-materials-lighting/SKILL.md)、[level-design](../skills/level-design/SKILL.md) | N08 N10 N22 |
+| 環境動態、拖尾 | [threejs-aaa-vfx-builder](../skills/threejs-aaa-vfx-builder/SKILL.md) | N11 N12 N13 |
+| 遊戲介面、HUD、背包 | [threejs-game-ui-designer](../skills/threejs-game-ui-designer/SKILL.md)、[game-ui-art](../skills/ui-craft/references/game-ui-art.md)、[mobile-viewport](../skills/ui-craft/references/mobile-viewport.md) | N02 N16 N19 |
+| 音效、配樂 | [E32 音效搜尋](../notes/games/handoffs/2026-12-22-library-sound-sources.md) | N07 |
+| 給 GPT 的美術需求 | [素材設計鐵則](https://github.com/littlebow11549/games/blob/HEAD/AGENTS.md)、[製作流程](https://github.com/littlebow11549/games/blob/HEAD/docs/GAME_DEV_PROCESS.md) | N01 N14 N15 |
+| 效能 | [performance-optimization](../skills/performance-optimization/SKILL.md) | N12 N22 |
+| 換引擎、裝新工具 | [E41 工具對照](../notes/games/handoffs/2026-12-23-library-oss-game-stack.md) | — |

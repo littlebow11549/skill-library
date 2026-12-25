@@ -32,6 +32,7 @@
 | N21 | `web-design/marquee-loop` |
 | N22 | `game-development/optimize-threejs-games`、`codex/optimize-web-animations` |
 | N23 | `codex/stitched-full-page-capture`、`workflow/workflow-progress-screenshots` |
+| N24 | `NVlabs/nanolize` 的 nano-code2video（Apache-2.0），只讀報導，未收原文與程式 |
 
 **還沒讀內文，遇到這類需求再讀**：
 

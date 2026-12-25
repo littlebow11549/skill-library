@@ -64,3 +64,25 @@
 - `level-design`、`camera-systems`、`game-feel`、`performance-optimization`。
 - 安裝前已掃描，沒有網路或執行外部指令的程式碼；`create-game-assets/scripts/` 只依賴 Pillow。
 - 這套技能沒有 Blender 建模、Tripo 等 AI 3D 生成、HD-2D 的內容，這部分仍依本筆記的流程 A～C。
+
+## 追加：用程式碼做 3D 影片的技能 nano-code2video（2026-12-25）
+
+起因：使用者提供 [图图 Elle 的 X 貼文](https://x.com/Elleelledu/status/2136317568814358713)，主題是「AI＋Blender 建模為什麼有塑膠味，8 個開源 3D 技能」。
+**取得範圍**：只從 X 官方嵌入介面讀到開頭與第 1 個技能名稱。第 2～8 個、貼文說的塑膠味原因、附圖都沒讀到，拿到截圖再補。
+**查證方式**：第 1 個技能讀了四篇報導，沒有直接讀原始倉庫，也沒有安裝或試跑。以下狀態都是「讀過（二手）」。
+
+| 項目 | 內容 |
+|---|---|
+| 是什麼 | NVIDIA 研究團隊放在 `NVlabs/nanolize` 的技能，Apache-2.0。教代理寫程式算出影片，不是影片生成模型 |
+| 支援 | Python 2D、GLSL、Blender、Three.js／Canvas、C++、程式音效 |
+| 做法 | 先鎖解析度、幀率、秒數與亂數種子；所有鏡頭寫在一張表；6～8 張關鍵格拼成一張看一兩次；完整算圖一次；最後用 ffprobe 加一張拼圖檢查 |
+| 省多少 | 開發者自己的 23 組比較：平均程式碼少 51.4%、token 少 68.7%、花費少 53.2%。部分組別沒有盲測畫質，沒有公布時間 |
+| 另有多代理版 | 需要 Linux Slurm 叢集與 Blender 4.5 LTS。10 秒 540p 影片要 96～171 分鐘、1.5～2.13 億輸入 token；40 秒拉力賽車示範用了 515 個代理、約 4,500 美元 |
+
+**對我們的判斷**
+- 可用：遊戲過場、宣傳短片、特效預覽的檢查流程，見 [NOTES](../../../NOTES.md) N24。
+- 不用：多代理版。成本與設備不符，與「適度派代理」的規則衝突。
+- 不解決塑膠味：這個技能省的是 token 與程式碼量，查到的報導沒有說它改善材質。塑膠味照 N08（反射光板、粗糙度變化、倒角）與本檔 B 段（把真實零件結構做出來）處理。
+- 安裝前注意：整包複製會連帶裝上常駐的 `nano-coding`，只要影片就單獨複製 `nano-code2video`；先審查內容再裝。
+
+來源：[AI News on X](https://ai-on-x.takushio2525.com/en/articles/20261224-nvidia-nano-code2video-skill/)、[XERJ](https://xerj.org/science/nvidia-nano-code2video)、[i10X](https://i10x.ai/news/nvidia-nano-code2video-open-source-3d-blender-agent-harness-results)、[The Decoder](https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/)

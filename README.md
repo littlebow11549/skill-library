@@ -87,7 +87,7 @@ python3 tools/library.py check
 |---|---|
 | `skills/` | 完整技能，每個一個資料夾 |
 | `projects/` | 各專案的「要做什麼 → 讀什麼」查表 |
-| `NOTES.md` | 設計學習筆記 N01～N23 |
+| `NOTES.md` | 設計學習筆記 N01～N24 |
 | `notes/games/`、`notes/cms/` | 遊戲與活動的實作經驗 |
 | `licenses/` | 第三方授權全文 |
 

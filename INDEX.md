@@ -117,6 +117,7 @@
 - [採用總表](notes/games/USAGE.md)：每一項技能、方法（M）與實作經驗（E）用在哪、怎麼驗、還缺什麼。
 - [採用鐵則](notes/games/ADOPTION.md)：LIB-02～10 與各經驗的必用條件。
 - [收錄紀錄](notes/games/handoffs/)與[外部教學筆記](notes/games/references/)。
+- [發光特效一律加色疊加](notes/games/handoffs/2026-12-25-library-additive-fx.md)：混合設定、輪廓、壓暗場景的做法。
 
 ## CMS 活動經驗筆記
 

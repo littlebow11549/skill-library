@@ -114,6 +114,8 @@
 
 ## 遊戲經驗筆記
 
+- [E47 連續中斷的骨架混合與展示時序](notes/games/handoffs/2026-12-26-interrupted-animation-blends.md)
+
 - [E46 從目標畫面到遊戲內材質](notes/games/handoffs/2026-12-26-scene-match.md)
 
 - [E45 關卡底材分層與缺圖回退](notes/games/handoffs/2026-12-26-layered-terrain.md)

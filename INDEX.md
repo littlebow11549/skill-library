@@ -114,6 +114,8 @@
 
 ## 遊戲經驗筆記
 
+- [E45 關卡底材分層與缺圖回退](notes/games/handoffs/2026-12-26-layered-terrain.md)
+
 - [採用總表](notes/games/USAGE.md)：每一項技能、方法（M）與實作經驗（E）用在哪、怎麼驗、還缺什麼。
 - [採用鐵則](notes/games/ADOPTION.md)：LIB-02～10 與各經驗的必用條件。
 - [收錄紀錄](notes/games/handoffs/)與[外部教學筆記](notes/games/references/)。

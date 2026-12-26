@@ -9,7 +9,7 @@
 
 | 要做的事 | 先讀 | 可用筆記 |
 |---|---|---|
-| 角色設計、三視圖 | [E14 三視圖](../notes/games/handoffs/2026-12-22-t-pose.md)、[E42 法線參考](../notes/games/handoffs/2026-12-23-library-cel-normal-reference.md) | N01 N14 |
+| 角色設計、三視圖 | [E14 三視圖、四視圖與非人型建模](../notes/games/handoffs/2026-12-22-t-pose.md)、[E42 法線參考](../notes/games/handoffs/2026-12-23-library-cel-normal-reference.md) | N01 N14 |
 | 招式、命中、首領演出 | [E44 證據式製作](../notes/games/handoffs/2026-12-24-library-mengto-method.md)、[game-feel](../skills/game-feel/SKILL.md)、[evidence-method](../skills/ui-craft/references/evidence-method.md) | N03 N04 N05 N06 N24 · [E47 中斷混合](../notes/games/handoffs/2026-12-26-interrupted-animation-blends.md) |
 | 抽卡、開箱、結算 | [E44 證據式製作](../notes/games/handoffs/2026-12-24-library-mengto-method.md)、[game-ui-art](../skills/ui-craft/references/game-ui-art.md) | N04 N05 N06 N20 |
 | 場景、材質、光影 | [E46 場景逐房、模型對照與命中幀](../notes/games/handoffs/2026-12-26-scene-match.md)、[E45 關卡底材分層](../notes/games/handoffs/2026-12-26-layered-terrain.md)、[threejs-materials-lighting](../skills/threejs-materials-lighting/SKILL.md)、[level-design](../skills/level-design/SKILL.md) | N08 N10 N22 |

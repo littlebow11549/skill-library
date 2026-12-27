@@ -115,6 +115,7 @@
 ## 遊戲經驗筆記
 
 - [E47 連續中斷的骨架混合與展示時序](notes/games/handoffs/2026-12-26-interrupted-animation-blends.md)
+- [E48 分段遭遇、清場與通路驗證](notes/games/handoffs/2026-12-27-horde-gates.md)
 
 - [E46 從目標畫面到遊戲內材質](notes/games/handoffs/2026-12-26-scene-match.md)
 

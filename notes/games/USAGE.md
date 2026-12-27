@@ -137,3 +137,4 @@
 | E46 | 從目標畫面到遊戲內材質 | - | scene-match | 不適用 | 適用 | 評測 | 適用 | 適用 | [逐作判斷與驗證](handoffs/2026-12-26-scene-match.md) |
 
 | E47 | 連續中斷的骨架混合與展示時序 | - | interrupted-animation-blends | 不適用 | 評測 | 適用 | 適用 | 暫緩 | [逐作判斷、重現方法與限制](handoffs/2026-12-26-interrupted-animation-blends.md) |
+| E48 | 分段遭遇、清場與通路驗證 | - | horde-gates | 不適用 | 評測 | 適用 | 適用 | 暫緩 | [逐作判斷與重驗方法](handoffs/2026-12-27-horde-gates.md) |

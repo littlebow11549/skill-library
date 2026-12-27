@@ -14,7 +14,7 @@
 | 抽卡、開箱、結算 | [E44 證據式製作](../notes/games/handoffs/2026-12-24-library-mengto-method.md)、[game-ui-art](../skills/ui-craft/references/game-ui-art.md) | N04 N05 N06 N20 |
 | 場景、材質、光影 | [E46 場景逐房、模型對照與命中幀](../notes/games/handoffs/2026-12-26-scene-match.md)、[E45 關卡底材分層](../notes/games/handoffs/2026-12-26-layered-terrain.md)、[threejs-materials-lighting](../skills/threejs-materials-lighting/SKILL.md)、[level-design](../skills/level-design/SKILL.md) | N08 N10 N22 · [E48 分段遭遇與通路](../notes/games/handoffs/2026-12-27-horde-gates.md) |
 | 環境動態、拖尾 | [threejs-aaa-vfx-builder](../skills/threejs-aaa-vfx-builder/SKILL.md) | N11 N12 N13 |
-| 遊戲介面、HUD、背包 | [threejs-game-ui-designer](../skills/threejs-game-ui-designer/SKILL.md)、[game-ui-art](../skills/ui-craft/references/game-ui-art.md)、[mobile-viewport](../skills/ui-craft/references/mobile-viewport.md) | N02 N16 N19 · [E13 多語重整](../notes/games/handoffs/2026-12-22-theme-controls.md) |
+| 遊戲介面、HUD、背包 | [E40 角色對話與雙方喊招](../notes/games/handoffs/2026-12-22-library-speech-layer.md)、[threejs-game-ui-designer](../skills/threejs-game-ui-designer/SKILL.md)、[game-ui-art](../skills/ui-craft/references/game-ui-art.md)、[mobile-viewport](../skills/ui-craft/references/mobile-viewport.md) | N02 N16 N19 · [E13 多語重整](../notes/games/handoffs/2026-12-22-theme-controls.md) |
 | 音效、配樂 | [E32 音效搜尋](../notes/games/handoffs/2026-12-22-library-sound-sources.md) | N07 |
 | 給 GPT 的美術需求 | [素材設計鐵則](https://github.com/littlebow11549/games/blob/HEAD/AGENTS.md)、[製作流程](https://github.com/littlebow11549/games/blob/HEAD/docs/GAME_DEV_PROCESS.md) | N01 N14 N15 |
 | 效能 | [performance-optimization](../skills/performance-optimization/SKILL.md) | N12 N22 |

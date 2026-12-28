@@ -141,3 +141,5 @@
 | E49 | SimReady 通用道具搜尋、減面、圖集合批 | - | simready-props | 適用 | 研究 | 研究 | 適用 | 適用 | [逐作判斷、來源、驗收限制](handoffs/2026-12-28-simready-props.md)：未安裝或實測產物；記憶水晶／小巴及奇幻場景有條件採用。 |
 | E50 | 核准高模無裂縫減面、單次綁骨與動作證據 | - | welded-mesh-rig-qa | 適用 | 適用 | 製作 | 適用 | 適用 | [實測流程、逐作限制與 QA](handoffs/2026-12-28-welded-mesh-rig-qa.md)：AR-112 四款候選，未接入正式遊戲。 |
 | E51 | 多尾多肢守護獸截面驗數與零點局部修正 | - | guardian-branch-count-rig | 適用 | 適用 | 製作 | 適用 | 適用 | [實際截面及多肢品質檢查](handoffs/2026-12-28-guardian-branch-count-rig.md)：AR-114 三款候選、15段，實機未驗。 |
+
+| E52 | 氣氛素材圖集與透明接縫驗收 | - | atmosphere-atlas-qa | 同類 | 製作 | 適用 | 適用 | 適用 | [18張原稿技術證據與實機限制](handoffs/2026-12-28-atmosphere-atlas-qa.md) |

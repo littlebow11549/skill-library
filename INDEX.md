@@ -113,6 +113,7 @@
 | [phaser-v4-new-features](skills/phaser-v4-new-features/SKILL.md) | 第 4 版新功能 |
 
 ## 遊戲經驗筆記
+- [E49 SimReady 現成道具搜尋、減面與貼圖合批（研究）](notes/games/handoffs/2026-12-28-simready-props.md)
 
 - [E47 連續中斷的骨架混合與展示時序](notes/games/handoffs/2026-12-26-interrupted-animation-blends.md)
 - [E48 分段遭遇、清場與通路驗證](notes/games/handoffs/2026-12-27-horde-gates.md)

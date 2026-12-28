@@ -73,6 +73,12 @@
 
 改動：`phaser-*` 加了目錄前綴並修正站內連結，其他只改寫指向原專案的連結。
 
+## E49 SimReady 通用 3D 道具（研究）
+
+- [作者工具](https://github.com/typeu910722-gife/nvidia-simready-3d/tree/c2b926c5adcc480fd684114f5251a5da1865422b)，MIT；本庫僅記研究摘要，未複製外部程式或資產。
+- [NVIDIA SimReady Assets](https://huggingface.co/datasets/nvidia/simready-assets/tree/c87614185fef57102b9c9dc1d44b5fa7a2a5d844)，資料集標示 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)；實際採用前逐件核對 package metadata、授權、署名、來源固定提交及改動；勿將其他資料集視同此授權。
+- [E49 研究及驗收方法](notes/games/handoffs/2026-12-28-simready-props.md)。
+
 ## 收錄規則
 
 只收可公開的內容。不收客戶資料、帳號密碼、未公開畫面，也不收無權再發布的圖片、模型與音檔。授權不明時只寫重點與連結。

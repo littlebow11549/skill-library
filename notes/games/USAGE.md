@@ -139,3 +139,4 @@
 | E47 | 連續中斷的骨架混合與展示時序 | - | interrupted-animation-blends | 不適用 | 評測 | 適用 | 適用 | 暫緩 | [逐作判斷、重現方法與限制](handoffs/2026-12-26-interrupted-animation-blends.md) |
 | E48 | 分段遭遇、清場與通路驗證 | - | horde-gates | 不適用 | 評測 | 適用 | 適用 | 暫緩 | [逐作判斷與重驗方法](handoffs/2026-12-27-horde-gates.md) |
 | E49 | SimReady 通用道具搜尋、減面、圖集合批 | - | simready-props | 適用 | 研究 | 研究 | 適用 | 適用 | [逐作判斷、來源、驗收限制](handoffs/2026-12-28-simready-props.md)：未安裝或實測產物；記憶水晶／小巴及奇幻場景有條件採用。 |
+| E50 | 核准高模無裂縫減面、單次綁骨與動作證據 | - | welded-mesh-rig-qa | 適用 | 適用 | 製作 | 適用 | 適用 | [實測流程、逐作限制與 QA](handoffs/2026-12-28-welded-mesh-rig-qa.md)：AR-112 四款候選，未接入正式遊戲。 |

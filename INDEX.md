@@ -113,6 +113,7 @@
 | [phaser-v4-new-features](skills/phaser-v4-new-features/SKILL.md) | 第 4 版新功能 |
 
 ## 遊戲經驗筆記
+- [E50 核准高模的無裂縫減面、單次綁骨與動作證據](notes/games/handoffs/2026-12-28-welded-mesh-rig-qa.md)
 - [E30 角色互動、步頻、人形步態、衣襬與手肘變形](notes/games/handoffs/2026-12-22-library-pet-gestures.md)
 - [E49 SimReady 現成道具搜尋、減面與貼圖合批（研究）](notes/games/handoffs/2026-12-28-simready-props.md)
 

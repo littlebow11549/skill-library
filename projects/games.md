@@ -11,6 +11,7 @@
 |---|---|---|
 | 角色設計、三視圖 | [E14 三視圖、四視圖、非人型綁骨與動作驗收](../notes/games/handoffs/2026-12-22-t-pose.md)、[E42 法線參考](../notes/games/handoffs/2026-12-23-library-cel-normal-reference.md) | N01 N14 |
 | 人形步態、支撐腳、衣襬與手肘變形 | [E30 步頻、綁骨與蒙皮](../notes/games/handoffs/2026-12-22-library-pet-gestures.md)、[E47 連續中斷與骨架混合](../notes/games/handoffs/2026-12-26-interrupted-animation-blends.md)、[E50 無裂縫減面、單次綁骨與動作證據](../notes/games/handoffs/2026-12-28-welded-mesh-rig-qa.md) | — |
+| 多尾、多肢、飛行與縮殼守護獸 | [E51 截面驗數、零點局部修正與骨架驗收](../notes/games/handoffs/2026-12-28-guardian-branch-count-rig.md)、[E50 焊接減面](../notes/games/handoffs/2026-12-28-welded-mesh-rig-qa.md) | — |
 | 招式、命中、首領演出 | [E44 證據式製作](../notes/games/handoffs/2026-12-24-library-mengto-method.md)、[game-feel](../skills/game-feel/SKILL.md)、[evidence-method](../skills/ui-craft/references/evidence-method.md) | N03 N04 N05 N06 N24 · [E47 中斷混合](../notes/games/handoffs/2026-12-26-interrupted-animation-blends.md) |
 | 抽卡、開箱、結算 | [E44 證據式製作](../notes/games/handoffs/2026-12-24-library-mengto-method.md)、[game-ui-art](../skills/ui-craft/references/game-ui-art.md) | N04 N05 N06 N20 |
 | 場景、材質、光影 | [E46 場景逐房、模型對照與命中幀](../notes/games/handoffs/2026-12-26-scene-match.md)、[E45 關卡底材分層](../notes/games/handoffs/2026-12-26-layered-terrain.md)、[threejs-materials-lighting](../skills/threejs-materials-lighting/SKILL.md)、[level-design](../skills/level-design/SKILL.md) | N08 N10 N22 · [E48 分段遭遇與通路](../notes/games/handoffs/2026-12-27-horde-gates.md) |

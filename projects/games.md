@@ -18,6 +18,7 @@
 | 多語字標、原件與圖案對位 | [E56 多語字標](../notes/games/E56-localized-title.md) |
 | 立體風聲、近障體感與固定步進錄影 | [E57 飛行聲場與淨空](../notes/games/E57-airflow.md) |
 | 水面誤覆、深度精度、飛行鏡位及動態畫布尺寸 | [E58 水面與地形遮擋](../notes/games/E58-water-depth.md) |
+| 開放地圖、真實街廓、可飛行空間、資料來源及授權下載 | [E59 開放圖資製作可飛行城市](../notes/games/E59-public-map.md) |
 | 招式、命中、首領演出 | [E44 證據式製作](../notes/games/handoffs/2026-12-24-library-mengto-method.md)、[game-feel](../skills/game-feel/SKILL.md)、[evidence-method](../skills/ui-craft/references/evidence-method.md) | N03 N04 N05 N06 N24 · [E47 中斷混合](../notes/games/handoffs/2026-12-26-interrupted-animation-blends.md) |
 | 抽卡、開箱、結算 | [E44 證據式製作](../notes/games/handoffs/2026-12-24-library-mengto-method.md)、[game-ui-art](../skills/ui-craft/references/game-ui-art.md) | N04 N05 N06 N20 |
 | 3D 場景製作、鏡頭、實機驗收、跨部門交接 | [game-3d-scene-qa](../skills/game-3d-scene-qa/SKILL.md) 先填[規格單](../skills/game-3d-scene-qa/references/brief.md)，檢查[近景、風場、水流、材質和速度](../skills/game-3d-scene-qa/references/production.md)。自由視角三點各八向，用 20 項量測與[離線工具](../skills/game-3d-scene-qa/scene-review.html)留證。同一機位回歸另接 [scene-review](../skills/scene-review/SKILL.md)。 |

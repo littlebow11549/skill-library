@@ -117,6 +117,7 @@
 - [E54 高速自由飛行的鏡頭、地貌與實測](notes/games/E54-flight-camera-terrain.md)
 - [E55 三段視角、觸控及轉向](notes/games/E55-camera-modes.md)
 - [E56 多語字標共用一件指定圖案](notes/games/E56-localized-title.md)
+- [E57 飛行聲場、鏡頭與淨空](notes/games/E57-airflow.md)
 - [E52 氣氛素材圖集、光影遮罩與透明接縫驗收](notes/games/handoffs/2026-12-28-atmosphere-atlas-qa.md)
 - [E51 多尾多肢守護獸的截面驗數、零點修正及原地動作](notes/games/handoffs/2026-12-28-guardian-branch-count-rig.md)
 - [E50 核准高模的無裂縫減面、單次綁骨與動作證據](notes/games/handoffs/2026-12-28-welded-mesh-rig-qa.md)

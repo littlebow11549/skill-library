@@ -1,0 +1,6 @@
+interface:
+  display_name: "3D 遊戲場景製作與量化驗收"
+  short_description: "由核定圖到實玩，檢查近景材質、環境動態、自由視角與真機效能"
+  default_prompt: "請用 $game-3d-scene-qa 製作或精修這個遊戲的 3D 場景，依核定圖逐鏡實測，交付對照畫面、效能紀錄與缺項。"
+policy:
+  allow_implicit_invocation: true

@@ -9,6 +9,7 @@
 
 | 要做的事 | 先讀 | 可用筆記 |
 |---|---|---|
+| 活動含即時 3D 場景或自由鏡頭 | [game-3d-scene-qa](../skills/game-3d-scene-qa/SKILL.md) 的取景表、可達性與效能抽樣，固定視角可用 fixed 模式。 |
 | 新活動頁、換主題 | [event-workflow](../skills/event-workflow/SKILL.md)、[docs/EVENT_THEME_RESKIN.md](../notes/cms/event-theme-reskin.md)、[game-ui-art](../skills/ui-craft/references/game-ui-art.md) | N01 N02 N03 N04 |
 | 開包、開箱、轉盤、開獎演出 | [event-workflow](../skills/event-workflow/SKILL.md)、[evidence-method](../skills/ui-craft/references/evidence-method.md) §3～§4、[three-d](../skills/ui-craft/references/three-d.md) | N04 N05 N06 N07 |
 | 3D 道具、材質、金屬框 | [three-d](../skills/ui-craft/references/three-d.md)、[texture-depth](../skills/ui-craft/references/texture-depth.md) | N08 N09 N10 |

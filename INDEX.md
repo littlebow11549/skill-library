@@ -1,6 +1,6 @@
 # 技能總索引
 
-共 69 個技能。設計類先從[專案查表](README.md)找，這裡用來找特定工具或引擎。
+共 70 個技能。設計類先從[專案查表](README.md)找，這裡用來找特定工具或引擎。
 每個技能的使用條件寫在它自己的 `SKILL.md`。來源與授權見 [SOURCES.md](SOURCES.md)。
 
 ## 設計與介面（1）
@@ -17,13 +17,14 @@
 | [character-motion-rabbit](skills/character-motion-rabbit/SKILL.md) | 人物與吉祥物連續動畫 |
 | [cms-scaffold](skills/cms-scaffold/SKILL.md) | 開新的 CMS 版本、換語言檢查 |
 
-## 遊戲流程與總庫（3）
+## 遊戲流程與總庫（4）
 
 | 技能 | 用途 |
 |---|---|
 | [game-workflow](skills/game-workflow/SKILL.md) | 遊戲製作流程 |
 | [game-library](skills/game-library/SKILL.md) | games 專用收件與查詢，在 games 專案內使用 |
 | [scene-review](skills/scene-review/SKILL.md) | 場景取景與同場景複測 |
+| [game-3d-scene-qa](skills/game-3d-scene-qa/SKILL.md) | 3D 場景製作、近景與環境動態、自由鏡頭 24 鏡位、20 項量測與真機驗收。附[單頁離線工具](skills/game-3d-scene-qa/scene-review.html)和[取樣說明](skills/game-3d-scene-qa/references/measurement.md) |
 
 ## 遊戲設計、手感與美術（10）
 

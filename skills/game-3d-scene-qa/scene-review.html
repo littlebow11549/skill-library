@@ -1,0 +1,278 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>場景驗收手冊 · 3D Scene Review</title><style>
+*{box-sizing:border-box}body{margin:0;color:#1b3434;background:#f4f5ef;font:15px/1.6 system-ui,"Noto Sans TC",sans-serif;--teal:#09665d;--line:#d9e2dc}main,header>div{max-width:1200px;margin:auto;padding:0 4%}header{background:#123533;color:white;border-bottom:4px solid #bafa95}header>div,.line,nav,.tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header>div{padding-block:16px;justify-content:space-between}.brand,b{font-weight:750}.brand{display:flex;align-items:center;gap:10px;font-size:16px;letter-spacing:1px}.logo{width:36px;height:36px}.tag{font:700 12px/1.7 monospace;letter-spacing:1.6px;color:#508078}button,.btn,select,input,textarea{font:inherit;color:inherit;border:1px solid #c6d5ce;padding:8px 12px;border-radius:7px;background:white;min-width:0}button,.btn,select{cursor:pointer;font-weight:650;font-size:14px}button:hover,.btn:hover{outline:2px solid #83c388}input,textarea,select{width:100%;display:block}input:focus,textarea:focus{outline:2px solid #51988b}.tools button,.tools .btn{background:#254b49;border-color:#4e6d68}.tools .primary,.primary{background:#c0f79d;color:#143734;border-color:#c0f79d}h1,h2,h3,p{margin:0}h1{font-size:30px;letter-spacing:.04em}h2{font-size:20px}h3{font-size:16px}.quiet,small{color:#546e68;font-size:13px}.heading{margin:26px 0 16px;display:flex;align-items:end;justify-content:space-between;flex-wrap:wrap;gap:8px}.card{border:1px solid var(--line);border-radius:14px;background:white;padding:21px;margin-bottom:16px}.meta{display:grid;gap:12px;grid-template-columns:repeat(4,1fr)}label{font-size:13px;font-weight:650}label input,label select{margin-top:4px;font-size:15px;font-weight:450}.summary{background:#143c39;position:relative;overflow:hidden;color:white;display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:26px;align-items:center;padding:24px 28px}.summary .tag,.summary small{color:#c0d9d3}.num{font:600 44px/1.36 system-ui;color:#c0f79d}.num span{font-size:17px;color:#c0d9d3}.barrow{display:grid;grid-template-columns:105px 1fr 62px;gap:8px;font-size:14px;align-items:center;line-height:2}.barrow span:last-child{text-align:right;font-variant-numeric:tabular-nums}.bar{height:6px;background:#38615b;border-radius:6px;overflow:hidden}.bar div{height:100%;background:#bafa95}.status{font-weight:bold;font-size:20px;color:#ffdc9e}.green{color:#c0f79d}nav{margin:18px 0;gap:4px;border-bottom:1px solid #cad7cf}nav button{border:0;background:none;padding:11px 15px;border-radius:0;color:#5d716c;border-bottom:3px solid transparent}nav button.on{border-color:var(--teal);color:var(--teal)}.line{justify-content:space-between}details.card{padding:0}summary{padding:15px 20px;font-weight:bold;cursor:pointer}summary small{float:right}.letter{font:700 14px monospace;background:#daf1df;padding:5px 8px;border-radius:6px;margin:0 10px 0 4px}.item{padding:15px 20px;display:grid;grid-template-columns:1.4fr .58fr 1fr;gap:20px;border-top:1px solid #e1e9e3;align-items:center}.pair{display:flex;gap:6px}.pair label{flex:1;min-width:0}.pair input{padding:6px}.pill{font-size:12px;background:#f2f4ef;padding:3px 7px;border-radius:5px;font-weight:500;margin-left:6px;color:#526862}.ok{background:#d4f5da;color:#26603a}.warn{background:#fff1d6;color:#88481a}input[type=checkbox]{display:inline;width:auto;vertical-align:middle}.stack>*+*{margin-top:12px}.note{padding:13px 16px;background:#e1ede5;border-radius:9px;margin:0 0 14px;font-size:14px}table{width:100%;text-align:left;border-collapse:collapse;font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}td,th{padding:9px;border-bottom:1px solid var(--line)}.scroll{overflow:auto}th{color:#546e68}ul{padding-left:20px}footer{padding:10px 0 38px}textarea{resize:vertical}a{color:var(--teal)}.spaced{margin:12px 0}.danger{color:#a33f1d}#flash{color:#934723;font-weight:bold}.printonly{display:none}
+@media(max-width:860px){.summary{grid-template-columns:1fr 1fr;gap:14px}.summary>div:nth-child(2){grid-row:2;grid-column:1/-1}.meta{grid-template-columns:1fr 1fr}.item{grid-template-columns:1fr 2fr;gap:8px}.item>div:first-child{grid-column:1/-1}.card{padding:15px}nav button{padding:8px}.tools{gap:5px}.tools>*{padding:6px 9px}.heading{margin-top:16px}.item{padding:12px}.num{font-size:35px}summary{padding:14px 10px}summary small{font-size:12px}}
+@media(max-width:490px){.item{grid-template-columns:1fr}.summary{grid-template-columns:1fr 1fr;gap:10px}.barrow{grid-template-columns:95px 1fr 60px}.tools>*{font-size:13px}.num{font-size:29px}h1{font-size:24px}nav button{font-size:13px;padding:7px 5px}.status{font-size:17px}}
+@media print{body{background:white;font-size:12px}main{padding:0}.tools,nav,button,.btn,#case,.heading small,footer,.noprint{display:none!important}section[hidden],.printonly{display:block!important}.card{break-inside:auto;padding:10px}header,.summary,.summary *{background:white!important;color:black!important}summary,.item,tr,.note{break-inside:avoid}.item{padding:5px;grid-template-columns:1.3fr .6fr 1fr;gap:10px}.item>div:first-child{grid-column:auto}.meta{grid-template-columns:repeat(4,1fr)}input,select{padding:3px!important;appearance:none}textarea,.evi{display:none}.printonly{overflow-wrap:anywhere;white-space:pre-wrap}.scroll{overflow:visible}td,th{white-space:normal;padding:3px;font-size:11px}.summary{grid-template-columns:1fr 2fr 1fr}.summary>div:nth-child(2){grid-row:auto;grid-column:auto}}
+</style></head><body>
+<header><div><div class="brand"><svg class="logo" viewBox="0 0 40 40" fill="none" stroke="#c0f79d" stroke-width="2"><path d="M2 13 20 3l18 10-18 10zM2 20l18 10 18-10M2 27l18 10 18-10M13 13l7-4 7 4-7 4z"/></svg>SCENE REVIEW <small style="color:#b5cabe">1.0</small></div><div class="tools"><label class="btn">讀取紀錄<input hidden style="display:none" type=file id="load" accept=".json"></label><button id="print">列印 PDF</button><button class="primary" id="save">匯出 JSON ↓</button></div></div></header>
+<main>
+<div class="heading"><div><div class="tag">3D GAME ART &nbsp; / &nbsp; 場景製作</div><h1>場景品質驗收</h1></div><small>每張表對應一個場景、一條路線、一個裝置設定。關閉前請匯出。</small></div>
+<div id="flash" role="status"></div><div class="card meta" id="profile"></div>
+<div class="card summary">
+<div><div class="tag">畫面品質</div><div class="num" id="score">—</div><small id="coverage"></small></div>
+<div id="bars"></div><div><div class="tag">送審判定</div><div id="ready" class="status"></div><small id="why"></small></div>
+</div>
+<nav id="nav"><button class="on" data-id="review">美術檢查</button><button data-id="measure">實機效能</button><button data-id="case">三場案例</button><button data-id="report">缺項與交接</button></nav>
+<section id="review">
+<div class="note">填寫「符合」及「抽測」次數，附可回查的檔案、鏡位或影片時間碼。低於最低抽測數或缺證據時保留待補。適用項目須測完，完整取景表優先於最低數量。自由視角的路線 ID 請用 free- 開頭，A4 至少 24 筆。</div>
+<div id="items"></div>
+<div class="card stack"><h2>必查項目</h2><p>檢查可見破洞、穿牆卡死、主要目標不可判讀、核定動態缺失或逆流、鏡頭切換穿幫及程式崩潰。任一項成立就退修。</p>
+<label>檢查結論<select id="block"><option value="">尚未檢查</option><option value="yes">發現重大缺陷</option><option value="no">逐一查核無重大缺陷</option></select></label>
+<textarea id="notes" placeholder="必填，附查核紀錄。若有缺陷，請列出位置、重現步驟與責任人。"></textarea><div class="printonly" id="printnotes"></div></div>
+</section>
+<section id="measure" hidden>
+<div class="card stack"><div class="line"><h2>幀時間檢查</h2><label class="btn primary">匯入採樣 JSON ＋<input id="files" type="file" multiple style="display:none" accept=".json"></label></div>
+<p id="rules"></p><div class="scroll" id="stats"></div><p id="perf"></p>
+<p class="quiet">採用每輪實際提交畫面的間隔，需同版本、場景、路線、裝置及繪圖尺寸。跨背景或暫停後重新採樣。軟體渲染與短測保留作參考。原始採樣只保存在本頁記憶體及匯出檔。</p>
+<label>長測與裝置紀錄<select id="thermal"><option value="">未完成</option><option value="no">發生降頻、記憶體超標或恢復異常</option><option value="yes">已按專案門檻通過長測與恢復</option></select></label><textarea id="thermalRef" placeholder="實機型號 / 系統 / 畫質、10 分鐘前後幀率與記憶體峰值、前景恢復紀錄路徑"></textarea><div class="printonly" id="printheat"></div>
+</div>
+</section>
+<section id="case" hidden><div class="card stack"><div class="tag">FIELD 36 &nbsp; / &nbsp; SWIFTSHADER</div><h2>《喵來神掌》三場實錄</h2><p>從封存的逐幀資料重算。390 × 844 視窗，繪圖尺寸 487 × 1055，各 20 個間隔。僅供定位負載，不列入目前專案。</p><div class="scroll" id="cases"></div><div class="note" id="lod"></div>
+<h3>練武場　｜　光向與材質</h3><p>窗光、沙袋和擂台同框。靠近地墊看纖維與磨耗，反向看懸鏈連接，檢查旗布上緣有沒有滑動。</p>
+<h3>美式街頭　｜　透視與反射</h3><p>沿鐵網斜向跑動，過水窪再轉身。逐幀檢查網格閃爍、反射方向與目標輪廓。</p>
+<h3>森林　｜　風場與水流</h3><p>由全景走至花床，沿河岸轉身。分別追蹤花根、花頭與泡沫，對照局部風向及河道流向。核對瀑布落點與水霧接觸位置。</p>
+</div><div class="card stack"><h2>換算你的場景</h2><div class="meta" id="calc"></div><p id="math"></p><small>以實際繪圖像素估算。貼圖數值為該物件取用的 UV 區域，未扣除斜視角與 mipmap 取樣影響。</small></div></section>
+<section id="report" hidden><div class="card stack"><div class="line"><h2>本輪交接</h2><button id="md">下載 Markdown</button></div><div id="out" style="white-space:pre-wrap;overflow-wrap:anywhere"></div></div></section>
+<footer class="quiet">建議起始值　總分 ≥ 90，各類 ≥ 80%，重大缺陷 0，實機另驗。送審後仍須由美術負責人核定。資料不會上傳。</footer></main><script>
+/* Scene QA 1.0 | Browser classic script or Node.js CommonJS. */
+(function(root){
+'use strict';
+function stats(log){
+ if (!Array.isArray(log?.rows)||!log.rows.length) throw Error("缺少 rows 幀間隔");
+ const frames=log.rows.map(r=>r?.ms);
+ if(frames.some(ms=>!Number.isFinite(ms)||ms<=0))throw Error("每幀 ms 必須大於 0");
+ const n=frames.length,total=frames.reduce((x,y)=>x+y,0);
+ const peak=k=>log.rows.every(r=>Number.isInteger(r[k])&&r[k]>=0)?log.rows.reduce((p,r)=>Math.max(p,r[k]),0):null;
+ const sorted=frames.slice().sort((x,y)=>x-y);
+ return {n,seconds:total/1000,fps:n*1000/total,p95:sorted[Math.ceil(.95*n)-1],worst:sorted[n-1],calls:peak('calls'),tris:peak('tris')};
+}
+function judge(log,fps){
+ if(!(Number.isFinite(fps)&&fps>0)) throw Error('目標 FPS 無效');
+ const s=stats(log),ms=1000/fps;
+ const slow=log.rows.filter(r=>r.ms>1.5*ms).length/s.n;
+ const issues=[];
+ if(log.physical!==true||!String(log.device||'').trim()||/swiftshader|llvmpipe|emulator|software|simulator/i.test(log.device+' '+log.renderer))issues.push('缺實機');
+ if(!['runId','device','stage','build','route'].every(k=>typeof log[k]==='string'&&log[k].trim())||!Array.isArray(log.buffer)||log.buffer.length!==2||!log.buffer.every(x=>Number.isInteger(x)&&x>0))issues.push('缺測試條件');
+ if(log.interrupted!==false)issues.push('前景狀態未確認');
+ if(s.seconds<60)issues.push('不足 60 秒');
+ const fail=[];
+ if(s.fps<fps*.97)fail.push('平均 FPS');
+ if(s.p95>ms*1.1)fail.push('P95');
+ if(slow>.01)fail.push('慢幀率');
+ if(s.worst>100)fail.push('最慢幀');
+ return {...s,slow,issues,fail,verdict:issues.length?'參考':fail.length?'需改善':'達標'};
+}
+function group(logs,profile){
+ const entries=logs.map(l=>judge(l,profile.fps));
+ const same=l=>['device','stage','build','route'].every(k=>l[k]===profile[k]);
+ const eligible=logs.filter((l,i)=>same(l)&&!entries[i].issues.length);
+ const unique=new Set(eligible.map(l=>l.runId));
+ const count=unique.size;
+ const problems=[];
+ if(logs.some(l=>!same(l)))problems.push('測試條件不符');
+ if(entries.some(e=>e.issues.length))problems.push('含參考紀錄');
+ if(count<3)problems.push('有效輪次不足');
+ if(count!==eligible.length)problems.push('輪次重複');
+ if(new Set(eligible.map(l=>l.buffer.join('x'))).size>1)problems.push('解析度不一');
+ const verdict=entries.some((e,i)=>same(logs[i])&&e.verdict==='需改善')?'需改善':problems.length?'待測':'達標';
+ return {entries,count,problems,verdict};
+}
+function start(meta){
+ if(!Array.isArray(meta.buffer))throw Error('請填實際繪圖緩衝區尺寸');
+ const rows=[];let last=null,closed=false,interrupted=!!document.hidden;
+ const hidden=()=>{if(document.hidden)interrupted=true};
+ document.addEventListener('visibilitychange',hidden);
+ const data={...meta,runId:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2),rows};
+
+ data.buffer=meta.buffer.slice();
+ return {
+ frame(calls,tris){
+  if(closed)throw Error('採樣已結束');
+  const now=performance.now();
+  if(last!==null)rows.push({ms:now-last,calls,tris});
+  last=now;
+ },
+ invalidate(){interrupted=true},
+ stop(){closed=true;document.removeEventListener('visibilitychange',hidden);return {...data,interrupted}}
+ };
+}
+const api={start,stats,judge,group};
+if(typeof module!=='undefined'&&module.exports){
+ module.exports=api;
+ if(require.main===module){
+  const [fps,...paths]=process.argv.slice(2);
+  if(!paths.length)throw Error('node scene-meter.js 30 file1.json [file2.json ...]');
+  for(const path of paths)console.log(path,judge(JSON.parse(require('node:fs').readFileSync(path,'utf8')),Number(fps)));
+ }
+}else root.SceneMeter=api;
+})(globalThis);
+
+const groups=[
+ ['A','核定圖還原',25,[
+ ['地標位置','同鏡位對齊核定圖。各地標中心偏移 ≤ 畫面短邊 3%。',5],
+ ['主體比例','比較主體外接框寬、高。兩者相對核定圖誤差均 ≤ 10%。',3],
+ ['景深分層','按核定分鏡逐格比對前、中、遠景，指定輪廓與遮擋順序均吻合。',3],
+ ['視角完整','逐一檢查取景表。畫面邊緣、背面及轉角無穿幫、破洞或未完區。',3]
+ ]],
+ ['B','材質與近景',20,[
+ ['貼圖密度','最接近鏡位量測，清晰材質有效來源像素 ÷ 投影像素 ≥ 1。風格化另登記目標。',5],
+ ['材質辨識','對照核定樣片，材質的紋理尺度、光澤範圍與磨耗位置均相符。',5],
+ ['接縫與重複','每區截取一張原尺寸近景。無接縫、拉伸或同一醒目污漬重複三次。',5],
+ ['輪廓與切換','沿近遠路徑來回。輪廓相對高模差 ≤ 短邊 0.5%，無整件跳現或細線閃爍。',3]
+ ]],
+ ['C','光影與空間',15,[
+ ['接地','檢查接觸點。懸空或下陷 ≤ 物件高度 1%，接觸陰影符合風格板。',5],
+ ['光向一致','同一光區下，比對陰影方向與核定光線，角差 ≤ 15°。無投影風格改測明暗面分區。',3],
+ ['明暗可讀','遊戲中最亮、最暗及逆光位置，指定目標外輪廓與關鍵紋理都看得清。',3],
+ ['移動穩定','連續轉視角，無漏光、影子跳動、反射黏鏡或曝光突變。',3]
+ ]],
+ ['D','環境動態',20,[
+ ['風與柔性物件','固定鏡頭拍 10 秒。固定端位移 ≤ 長度 1%，自由端峰峰值符合風力表，微風起點 3–15%。',5,true],
+ ['水流與方向','追蹤泡沫或漂流物至少 1 秒。方向與局部流向夾角 ≤ 30°，流速在設定值 ±20%。',5,true],
+ ['環境節奏','各取 10 秒。相鄰同類物件有相位差，連動效果符合因果，停動區符合設定。',3,true],
+ ['循環與暫停','跨循環及暫停恢復各測。無跳格、瞬移、粒子暴增或非預期凍結。',3,true]
+ ]],
+ ['E','遊玩與鏡頭',20,[
+ ['目標辨識','首次看畫面的測試者在 1 秒內正確指出目標或路線。記錄每次結果。',5],
+ ['可達與碰撞','沿可行走區、邊界及障礙測試。無卡死、掉出、穿牆或錯誤阻擋。',6,true],
+ ['動作與構圖','進行核心操作和視角切換。角色、前景、特效及介面沒有遮斷關鍵資訊。',5],
+ ['壓力畫面','以設計上限同時觸發角色、特效與環境，目標、警示與互動點維持可讀。',3]
+ ]]
+];
+function evaluate(rows,route=''){
+ let score=0,coverage=0,missing=0,na=0;
+ const sections=groups.map(([id,title,w,list])=>{
+ let sum=0,n=0,verified=0;
+ const items=list.map(([name,desc,min,opt],i)=>{
+  const key=id+(i+1),r=rows[key]||{},evidence=typeof r.ref==='string'&&!!r.ref.trim();
+  const skip=r.na===true&&opt&&evidence;
+  if(skip){na++;return {key,state:'排除'}}
+  n++;
+  if(key==='A4'&&/^free(?:$|-)/i.test(route))min=24;
+  const valid=!r.na&&Number.isInteger(r.n)&&r.n>=min&&Number.isInteger(r.ok)&&r.ok>=0&&r.ok<=r.n&&evidence;
+  if(valid){sum+=r.ok/r.n;verified++}else missing++;
+  return {key,state:valid?(r.ok===r.n?'全數符合':'部分失分'):'待補'};
+ });
+ score+=n?w*sum/n:0;coverage+=n?w*verified/n:0;
+ return {id,title,w,verified,n,items,pct:n?sum/n*100:0};
+ });
+ return {score,coverage,na,missing,sections,complete:sections.every(s=>s.n&&s.n===s.verified),quality:score>=90-1e-8&&sections.every(s=>s.pct>=80-1e-8)};
+}
+if(typeof module!=='undefined')module.exports={groups,evaluate};
+
+function decide(data,perf){
+ const m=data.meta,e=evaluate(data.rows,m.route),flags=[];
+ const fpsOK=Number.isInteger(+m.fps)&&+m.fps>=1&&+m.fps<=240;
+ const core=['project','stage','build','ref','route','device','fps','owner'];
+ if(core.some(k=>typeof m[k]!=='string'||!m[k].trim())||!fpsOK)flags.push('基本資料待填');
+ if(!e.complete)flags.push('美術待補');
+ else if(!e.quality)flags.push('美術未達標');
+ if(m.block==='yes')flags.push('重大缺陷');
+ else if(m.block!=='no'||!m.notes?.trim())flags.push('重大缺陷待查');
+ if(perf.verdict!=='達標'||!fpsOK)flags.push('實機'+(fpsOK?perf.verdict:'待測'));
+ if(m.thermal!=='yes'||!m.thermalRef?.trim())flags.push(m.thermal==='no'?'長測異常':'長測待驗');
+ const verdict=flags.length?(flags.some(f=>['重大缺陷','美術未達標','實機需改善','長測異常'].includes(f))?'需退修':'尚未送審'):'可送人工核定';
+ return {flags,verdict};
+}
+if(typeof module!=='undefined')module.exports.decide=decide;
+
+
+const samples=[{"stage": "gym", "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)", "viewport": [390, 844, 3], "buffer": [487, 1055], "fps": 1.56, "p95": 700, "maxCalls": 123, "maxTriangles": 195250, "rows": [{"ms": 550, "tris": 170662, "calls": 106, "pose": "Run", "x": 0.24026931409859847, "z": -1.3959364571706305}, {"ms": 533.3, "tris": 170662, "calls": 106, "pose": "Run", "x": 0.282775821958423, "z": -1.6112938359548743}, {"ms": 566.6, "tris": 170662, "calls": 106, "pose": "Run", "x": 0.3252823298182475, "z": -1.826651214739118}, {"ms": 616.7, "tris": 170662, "calls": 106, "pose": "Run", "x": 0.367788837678072, "z": -2.042008593523362}, {"ms": 583.3, "tris": 178730, "calls": 111, "pose": "Run", "x": 0.41029534553789654, "z": -2.257365972307606}, {"ms": 566.7, "tris": 178730, "calls": 111, "pose": "Run", "x": 0.45280185339772105, "z": -2.47272335109185}, {"ms": 683.3, "tris": 178730, "calls": 111, "pose": "Run", "x": 0.49530836125754557, "z": -2.688080729876094}, {"ms": 683.2, "tris": 178730, "calls": 111, "pose": "Walk", "x": 0.5378148691173701, "z": -2.688080729876094}, {"ms": 633.3, "tris": 186990, "calls": 117, "pose": "Walk", "x": 0.5803213769771945, "z": -2.688080729876094}, {"ms": 600, "tris": 186990, "calls": 117, "pose": "Walk", "x": 0.622827884837019, "z": -2.688080729876094}, {"ms": 700, "tris": 186990, "calls": 117, "pose": "Idle", "x": 0.622827884837019, "z": -2.688080729876094}, {"ms": 650, "tris": 186990, "calls": 117, "pose": "Idle", "x": 0.622827884837019, "z": -2.688080729876094}, {"ms": 683.3, "tris": 195250, "calls": 123, "pose": "Idle", "x": 0.622827884837019, "z": -2.688080729876094}, {"ms": 666.6, "tris": 195250, "calls": 123, "pose": "Idle", "x": 0.622827884837019, "z": -2.688080729876094}, {"ms": 683.3, "tris": 195250, "calls": 123, "pose": "Idle", "x": 0.622827884837019, "z": -2.688080729876094}, {"ms": 666.6, "tris": 195250, "calls": 123, "pose": "Idle", "x": 0.622827884837019, "z": -2.688080729876094}, {"ms": 700.1, "tris": 195250, "calls": 123, "pose": "Idle", "x": 0.622827884837019, "z": -2.688080729876094}, {"ms": 666.6, "tris": 195250, "calls": 123, "pose": "Idle", "x": 0.622827884837019, "z": -2.688080729876094}, {"ms": 650, "tris": 195250, "calls": 123, "pose": "Idle", "x": 0.622827884837019, "z": -2.688080729876094}, {"ms": 699.9, "tris": 195250, "calls": 123, "pose": "Idle", "x": 0.622827884837019, "z": -2.688080729876094}], "dual": {"pose": "Palm_R", "delta": -0.10777031802744794, "turn": 10.915554311017496, "air": 0.21000000000000002, "step": true}, "start": {"normal": 145882, "high": 145882, "position": 0, "air": 0.08}}, {"stage": "street", "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)", "viewport": [390, 844, 3], "buffer": [487, 1055], "fps": 1.81, "p95": 616.7, "maxCalls": 129, "maxTriangles": 278146, "rows": [{"ms": 433.3, "tris": 228718, "calls": 100, "pose": "Run", "x": 0.24026931409859925, "z": -1.3959364571706345}, {"ms": 466.6, "tris": 228718, "calls": 100, "pose": "Run", "x": 0.28277582195842377, "z": -1.6112938359548783}, {"ms": 483.4, "tris": 228718, "calls": 100, "pose": "Run", "x": 0.3252823298182483, "z": -1.826651214739122}, {"ms": 500, "tris": 228718, "calls": 100, "pose": "Run", "x": 0.3677888376780728, "z": -2.042008593523366}, {"ms": 500, "tris": 245198, "calls": 110, "pose": "Run", "x": 0.4102953455378973, "z": -2.25736597230761}, {"ms": 499.9, "tris": 245198, "calls": 110, "pose": "Run", "x": 0.45280185339772183, "z": -2.472723351091854}, {"ms": 533.4, "tris": 245198, "calls": 110, "pose": "Run", "x": 0.49530836125754635, "z": -2.688080729876098}, {"ms": 566.6, "tris": 245198, "calls": 110, "pose": "Walk", "x": 0.5378148691173709, "z": -2.688080729876098}, {"ms": 549.9, "tris": 261678, "calls": 120, "pose": "Walk", "x": 0.5803213769771953, "z": -2.688080729876098}, {"ms": 550.1, "tris": 261666, "calls": 119, "pose": "Walk", "x": 0.6228278848370198, "z": -2.688080729876098}, {"ms": 566.6, "tris": 261666, "calls": 119, "pose": "Idle", "x": 0.6228278848370198, "z": -2.688080729876098}, {"ms": 566.7, "tris": 261666, "calls": 119, "pose": "Idle", "x": 0.6228278848370198, "z": -2.688080729876098}, {"ms": 583.3, "tris": 278146, "calls": 129, "pose": "Idle", "x": 0.6228278848370198, "z": -2.688080729876098}, {"ms": 583.3, "tris": 278146, "calls": 129, "pose": "Idle", "x": 0.6228278848370198, "z": -2.688080729876098}, {"ms": 600, "tris": 278146, "calls": 129, "pose": "Idle", "x": 0.6228278848370198, "z": -2.688080729876098}, {"ms": 616.6, "tris": 278146, "calls": 129, "pose": "Idle", "x": 0.6228278848370198, "z": -2.688080729876098}, {"ms": 599.9, "tris": 278146, "calls": 129, "pose": "Idle", "x": 0.6228278848370198, "z": -2.688080729876098}, {"ms": 616.7, "tris": 278146, "calls": 129, "pose": "Idle", "x": 0.6228278848370198, "z": -2.688080729876098}, {"ms": 616.7, "tris": 278146, "calls": 129, "pose": "Idle", "x": 0.6228278848370198, "z": -2.688080729876098}, {"ms": 616.5, "tris": 278146, "calls": 129, "pose": "Idle", "x": 0.6228278848370198, "z": -2.688080729876098}], "dual": {"pose": "Palm_R", "delta": -0.10777031802744794, "turn": 10.915554311017496, "air": 0.21000000000000002, "step": true}, "start": {"normal": 171058, "high": 171058, "position": 0, "air": 0.08}}, {"stage": "forest", "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)", "viewport": [390, 844, 3], "buffer": [487, 1055], "fps": 1.3, "p95": 866.6, "maxCalls": 144, "maxTriangles": 398917, "rows": [{"ms": 700, "tris": 351911, "calls": 117, "pose": "Run", "x": 0.2403114591319806, "z": -1.3961518857411175}, {"ms": 649.9, "tris": 351911, "calls": 117, "pose": "Run", "x": 0.2828179669918051, "z": -1.6115092645253613}, {"ms": 700.1, "tris": 351911, "calls": 117, "pose": "Run", "x": 0.32532447485162963, "z": -1.826866643309605}, {"ms": 699.9, "tris": 351911, "calls": 117, "pose": "Run", "x": 0.36783098271145415, "z": -2.042224022093849}, {"ms": 700, "tris": 368391, "calls": 127, "pose": "Run", "x": 0.41033749057127866, "z": -2.257581400878093}, {"ms": 699.9, "tris": 368391, "calls": 127, "pose": "Run", "x": 0.4528439984311032, "z": -2.472938779662337}, {"ms": 750.1, "tris": 368391, "calls": 127, "pose": "Run", "x": 0.4953505062909277, "z": -2.688296158446581}, {"ms": 766.6, "tris": 368391, "calls": 127, "pose": "Walk", "x": 0.5378570141507522, "z": -2.688296158446581}, {"ms": 749.9, "tris": 382449, "calls": 135, "pose": "Walk", "x": 0.5803635220105766, "z": -2.688296158446581}, {"ms": 766.7, "tris": 382437, "calls": 134, "pose": "Walk", "x": 0.6228700298704011, "z": -2.688296158446581}, {"ms": 783.3, "tris": 382437, "calls": 134, "pose": "Idle", "x": 0.6228700298704011, "z": -2.688296158446581}, {"ms": 800, "tris": 382437, "calls": 134, "pose": "Idle", "x": 0.6228700298704011, "z": -2.688296158446581}, {"ms": 799.9, "tris": 398917, "calls": 144, "pose": "Idle", "x": 0.6228700298704011, "z": -2.688296158446581}, {"ms": 799.9, "tris": 398917, "calls": 144, "pose": "Idle", "x": 0.6228700298704011, "z": -2.688296158446581}, {"ms": 816.8, "tris": 398917, "calls": 144, "pose": "Idle", "x": 0.6228700298704011, "z": -2.688296158446581}, {"ms": 833.3, "tris": 398917, "calls": 144, "pose": "Idle", "x": 0.6228700298704011, "z": -2.688296158446581}, {"ms": 866.6, "tris": 398917, "calls": 144, "pose": "Idle", "x": 0.6228700298704011, "z": -2.688296158446581}, {"ms": 866.6, "tris": 398917, "calls": 144, "pose": "Idle", "x": 0.6228700298704011, "z": -2.688296158446581}, {"ms": 816.7, "tris": 398917, "calls": 144, "pose": "Idle", "x": 0.6228700298704011, "z": -2.688296158446581}, {"ms": 833.2, "tris": 398917, "calls": 144, "pose": "Idle", "x": 0.6228700298704011, "z": -2.688296158446581}], "dual": {"pose": "Palm_R", "delta": -0.10777031802744794, "turn": 10.915554311017496, "air": 0.21000000000000002, "step": true}, "start": {"normal": 295444, "high": 360133, "position": 0, "air": 0.08}}];
+
+const $=id=>document.getElementById(id),fields={project:['遊戲','專案名稱'],stage:['場景 ID','forest'],build:['版本','Git SHA / Build'],ref:['核定圖與規格','連結或檔案路徑'],route:['路線與鏡位表','free-01 / fixed-01'],device:['實機與畫質設定','裝置、系統、畫質'],fps:['目標 FPS','30'],owner:['驗收人','姓名 / 日期']};
+const extra=['block','notes','thermal','thermalRef'];
+let logs=[],report='',dirty=false;
+const fmt=(v,d=1)=>v==null?'—':v.toLocaleString('en-US',{maximumFractionDigits:d});
+$('profile').innerHTML=Object.entries(fields).map(([k,[name,ph]])=>`<label>${name}<input id="${k}" placeholder="${ph}" ${k==='fps'?'type="number" min="1" max="240" value="30"':''}></label>`).join('');
+const criteria=[];
+for(const [id,title,w,list] of groups){
+ $('items').insertAdjacentHTML('beforeend',`<details class="card" ${id==='A'?'open':''}><summary><span class="letter">${id}</span>${title}<small id="sub${id}"></small></summary>${list.map(([name,desc,min,opt],i)=>{
+ const k=id+(i+1);criteria.push({k,name,min,opt});
+ return `<div class="item"><div><h3>${k}　${name}<span class="pill" id="s${k}"></span></h3><p class="quiet">${desc} 至少 <span id="min${k}">${min}</span> 筆。</p></div><div class="pair"><label>符合<input id="y${k}" type=number min=0 step=1></label><label>抽測<input id="n${k}" type=number min="${min}" step=1></label></div><div><label>證據 ${opt?'/ 排除理由':''}<input class="evi" id="r${k}" placeholder="檔名、時間碼"></label><div class="printonly" id="p${k}"></div>${opt?`<label><input type="checkbox" id="x${k}"> 此場景不適用</label>`:''}</div></div>`;
+ }).join('')}</details>`)
+}
+const val=id=>$(id).value.trim(),num=id=>val(id)===''?null:+val(id);
+function collect(){
+ const meta=Object.fromEntries([...Object.keys(fields),...extra].map(k=>[k,val(k)]));
+ return {schema:'SceneQA-1',meta,rows:Object.fromEntries(criteria.map(({k})=>[k,{ok:num('y'+k),n:num('n'+k),ref:val('r'+k),na:!!$('x'+k)?.checked}])),logs};
+}
+function draw(){
+ const {meta:m,rows}=collect(),e=evaluate(rows,m.route);
+ const minViews=/^free(?:$|-)/i.test(m.route)?24:3;$('minA4').textContent=minViews;$('nA4').min=minViews;
+ const validFPS=Number.isInteger(+m.fps)&&+m.fps>=1&&+m.fps<=240;
+ const fps=validFPS?+m.fps:30;
+ const tests=SceneMeter.group(logs,{...m,fps});
+ const todo=[],fixes=[],exclude=[];
+ for(const g of e.sections){
+ $('sub'+g.id).textContent=`${g.verified}/${g.n} 已驗 · ${g.w} 分`;
+ if(!g.n)todo.push(g.title+'全數排除，需重新定義同類測項');
+ for(const {key:k,state} of g.items){
+ const r=rows[k],s=$('s'+k),label=k+' '+criteria.find(c=>c.k===k).name;
+ s.textContent=state;s.className='pill '+(state==='全數符合'?'ok':state==='部分失分'?'warn':'');
+ $('n'+k).disabled=$('y'+k).disabled=r.na;$('p'+k).textContent=r.ref;
+ if(state==='待補')todo.push(label);
+ if(state==='部分失分')fixes.push(label+' '+r.ok+'/'+r.n+' · '+r.ref);
+ if(state==='排除')exclude.push(label+' · '+r.ref);
+ }}
+ $('bars').innerHTML=e.sections.map(g=>`<div class="barrow"><span>${g.title}</span><div class="bar"><div style="width:${g.pct}%"></div></div><span>${g.verified?fmt(g.w*g.pct/100):'–'} / ${g.w}</span></div>`).join('');
+ $('score').innerHTML=(e.complete?fmt(e.score):'待補')+' <span>/ 100</span>';
+ $('coverage').textContent='加權證據覆蓋 '+fmt(e.coverage)+'%　排除 '+e.na+' 項';
+ $('rules').textContent=validFPS?`每輪 ≥ 60 秒，共 3 輪以上。平均 ≥ ${fmt(fps*.97,2)} FPS，P95 ≤ ${fmt(1100/fps,2)} ms，超過 ${fmt(1500/fps,2)} ms 的幀 ≤ 1%，單幀最長 100 ms。`:'目標 FPS 須填 1 至 240 的整數。';
+ $('stats').innerHTML=logs.length?`<table><tr><th>輪次</th><th>秒</th><th>FPS</th><th>P95 ms</th><th>慢幀 %</th><th>最長 ms</th><th>判定</th><th></th></tr>${tests.entries.map((s,i)=>`<tr><td>${i+1}</td><td>${fmt(s.seconds)}</td><td>${fmt(s.fps,2)}</td><td>${fmt(s.p95,2)}</td><td>${fmt(s.slow*100,2)}</td><td>${fmt(s.worst)}</td><td>${validFPS?s.verdict+' '+(s.issues.length?s.issues:s.fail).join('、'):'待設定'}</td><td><button data-drop="${i}">移除</button></td></tr>`).join('')}</table>`:'尚無採樣。操作方式見技能包的 references/measurement.md。';
+ $('perf').textContent='有效輪次 '+tests.count+'　'+(validFPS?tests.verdict:'待設定')+'　'+tests.problems.join('、');
+ $('printnotes').textContent=m.notes;$('printheat').textContent=m.thermalRef;
+ const {flags,verdict}=decide({meta:m,rows},tests);
+ $('ready').textContent=verdict;$('ready').className='status '+(flags.length?'':'green');
+ $('why').textContent=flags.join(' · ')||'本張表已齊備，請核對其他裝置與場景。';
+ report=['# 場景交接　'+(m.project||'未命名')+' / '+m.stage,verdict+'　'+flags.join('、'),'',
+ ...Object.keys(fields).map(k=>fields[k][0]+'　'+(m[k]||'未填')),'',
+ '## 美術　'+$('score').textContent+'　'+$('coverage').textContent,
+ ...e.sections.map(s=>s.title+'　'+(s.verified===s.n&&s.n?fmt(s.pct)+'%':'待補 '+(s.n-s.verified)+' 項')+'　權重 '+s.w),
+ '待補　'+(todo.join('、')||'無'),'失分　'+(fixes.join('\n')||'無'),'排除　'+(exclude.join('\n')||'無'),
+ '重大缺陷　'+$('block').selectedOptions[0].text+'　'+m.notes,'',
+ '## 實機　'+$('perf').textContent,$('rules').textContent,
+ ...tests.entries.map((s,i)=>[logs[i].runId||i+1,fmt(s.seconds)+'s',fmt(s.fps,2)+' fps','P95 '+fmt(s.p95)+'ms','慢幀 '+fmt(s.slow*100,2)+'%','最長 '+fmt(s.worst)+'ms',validFPS?s.verdict:'待設定',s.issues.join('、'),s.fail.join('、')].join('　')),
+ $('thermal').selectedOptions[0].text+'　'+m.thermalRef,'','## 證據索引',...criteria.map(({k,name})=>k+' '+name+'　'+(rows[k].na?'排除':(rows[k].ok??'—')+'/'+(rows[k].n??'—'))+'　'+rows[k].ref)].join('\n');
+ $('out').textContent=report;
+}
+function download(filename,content,type='text/plain'){
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([content],{type}));a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+}
+$('save').onclick=()=>{download((val('stage')||'scene')+'-review.json',JSON.stringify(collect()),'application/json');dirty=false};
+$('md').onclick=()=>download((val('stage')||'scene')+'-report.md',report);
+let opened=[];
+window.onbeforeprint=()=>{opened=[...document.querySelectorAll('details:not([open])')];opened.forEach(d=>d.open=true)};
+window.onafterprint=()=>opened.forEach(d=>d.open=false);
+$('print').onclick=()=>window.print();
+function checkLog(l){SceneMeter.stats(l);if(!l||typeof l!=='object'||Array.isArray(l))throw Error('格式錯誤')}
+$('load').onchange=async function(){
+ try{
+ if(!this.files.length)return;
+ const d=JSON.parse(await this.files[0].text());
+ if(d.schema!=='SceneQA-1'||!Array.isArray(d.logs)||![...Object.keys(fields),...extra].every(k=>typeof d.meta[k]==='string')||!['','yes','no'].includes(d.meta.block)||!['','yes','no'].includes(d.meta.thermal)||!criteria.every(({k})=>typeof d.rows[k]?.ref==='string'&&typeof d.rows[k].na==='boolean'))throw Error('請讀取本工具匯出的 JSON。逐幀檔請放到實機效能。');
+ d.logs.forEach(checkLog);
+ if(dirty&&!confirm('以檔案取代目前未匯出的內容？'))return;
+ for(const k of [...Object.keys(fields),...extra])$(k).value=d.meta[k];
+ for(const {k,opt} of criteria){
+ const r=d.rows[k];$('r'+k).value=r.ref;$('y'+k).value=r.ok??'';$('n'+k).value=r.n??'';if(opt)$('x'+k).checked=r.na;
+ }
+ logs=d.logs;dirty=false;draw();$('flash').textContent='已載入紀錄';
+ }catch(err){$('flash').textContent=err.message}finally{this.value=''}
+};
+$('files').onchange=async function(){
+ try{
+ const batch=await Promise.all([...this.files].map(async f=>JSON.parse(await f.text())));
+ batch.forEach(checkLog);logs.push(...batch);dirty=true;draw();$('flash').textContent='';
+ }catch(err){$('flash').textContent=err.message}finally{this.value=''}
+};
+$('stats').onclick=e=>{const i=e.target.dataset.drop;if(i!=null){logs.splice(+i,1);dirty=true;draw()}};
+$('nav').onclick=e=>{const id=e.target.dataset.id;if(!id)return;document.querySelectorAll('section').forEach(s=>s.hidden=s.id!==id);document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b===e.target))};
+$('cases').innerHTML='<table><tr><th>場景</th><th>軟體 FPS</th><th>P95 ms</th><th>呼叫峰值</th><th>三角面峰值</th></tr>'+samples.map((l,i)=>{const s=SceneMeter.stats(l);return `<tr><td>${['練武場','美式街頭','森林'][i]}</td><td>${s.fps.toFixed(2)}</td><td>${fmt(s.p95)}</td><td>${fmt(s.calls)}</td><td>${fmt(s.tris)}</td></tr>`}).join('')+'</table>';
+const {normal,high}=samples[2].start;
+$('lod').textContent=`森林同一開局鏡位，花床切換後從 ${fmt(high)} 降至 ${fmt(normal)} 三角面，減少 ${fmt(high-normal)}（${fmt(100*(high-normal)/high,2)}%）。移動中的峰值另計，不能直接推算 FPS 或記憶體。`;
+$('calc').innerHTML=['畫面短邊 px','地標偏移 px','取用貼圖寬 px','物件投影寬 px'].map((v,i)=>`<label>${v}<input id="c${i}" type=number min=0 value="${[1080,25,512,640][i]}"></label>`).join('');
+function calc(){const [a,b,c,d]=[0,1,2,3].map(i=>num('c'+i));$('math').textContent=a>0&&b!==null&&b>=0&&c>0&&d>0?`A1　偏移 ${fmt(100*b/a,2)}%，${b/a<=.03?'符合':'超過'} 3%（${fmt(.03*a,2)} px）。　B1　密度 ${fmt(c/d,2)}，${c>=d?'符合起始值。':'尚差 '+Math.ceil(d-c)+' px，優先檢查 UV 分配。'}`:'請輸入有效尺寸。'}
+document.addEventListener('input',e=>{if(e.target.closest('#calc'))return calc();if(e.target.type==='file')return;dirty=true;$('flash').textContent='';draw()});
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}};
+draw();calc();
+</script></body></html>

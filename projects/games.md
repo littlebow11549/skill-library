@@ -14,6 +14,7 @@
 | 多尾、多肢、飛行與縮殼守護獸 | [E51 截面驗數、零點局部修正與骨架驗收](../notes/games/handoffs/2026-12-28-guardian-branch-count-rig.md)、[E50 焊接減面](../notes/games/handoffs/2026-12-28-welded-mesh-rig-qa.md) | — |
 | 特效檢視與版本複審、關節擠壓、穿插、角色分階光影、高解析材質、戰鬥流暢度、幀間隔採樣與實例裁切 | [E53 檢視與匯出流程](../notes/games/handoffs/2026-12-29-auditable-art-review.md) |
 | 低空高速飛行、追尾鏡頭、地表分級與三角數對照 | [E54 自由飛行](../notes/games/E54-flight-camera-terrain.md) |
+| 第一人稱、頭後、全身三視角循環與觸控 | [E55 三段視角](../notes/games/E55-camera-modes.md) |
 | 招式、命中、首領演出 | [E44 證據式製作](../notes/games/handoffs/2026-12-24-library-mengto-method.md)、[game-feel](../skills/game-feel/SKILL.md)、[evidence-method](../skills/ui-craft/references/evidence-method.md) | N03 N04 N05 N06 N24 · [E47 中斷混合](../notes/games/handoffs/2026-12-26-interrupted-animation-blends.md) |
 | 抽卡、開箱、結算 | [E44 證據式製作](../notes/games/handoffs/2026-12-24-library-mengto-method.md)、[game-ui-art](../skills/ui-craft/references/game-ui-art.md) | N04 N05 N06 N20 |
 | 場景、材質、光影 | [E52 氛圍圖集、灰階遮罩與透明接縫](../notes/games/handoffs/2026-12-28-atmosphere-atlas-qa.md)、 [E46 場景逐房、模型對照與命中幀](../notes/games/handoffs/2026-12-26-scene-match.md)、[E45 關卡底材分層](../notes/games/handoffs/2026-12-26-layered-terrain.md)、[threejs-materials-lighting](../skills/threejs-materials-lighting/SKILL.md)、[level-design](../skills/level-design/SKILL.md) | N08 N10 N22 · [E48 分段遭遇與通路](../notes/games/handoffs/2026-12-27-horde-gates.md) |

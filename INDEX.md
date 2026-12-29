@@ -115,6 +115,7 @@
 ## 遊戲經驗筆記
 - [E53 特效逐項決策、版本複審、關節擠壓、穿插、角色分階光影、高解析材質、戰鬥流暢度、幀間隔採樣與實例裁切](notes/games/handoffs/2026-12-29-auditable-art-review.md)
 - [E54 高速自由飛行的鏡頭、地貌與實測](notes/games/E54-flight-camera-terrain.md)
+- [E55 三段視角、觸控及轉向](notes/games/E55-camera-modes.md)
 - [E52 氣氛素材圖集、光影遮罩與透明接縫驗收](notes/games/handoffs/2026-12-28-atmosphere-atlas-qa.md)
 - [E51 多尾多肢守護獸的截面驗數、零點修正及原地動作](notes/games/handoffs/2026-12-28-guardian-branch-count-rig.md)
 - [E50 核准高模的無裂縫減面、單次綁骨與動作證據](notes/games/handoffs/2026-12-28-welded-mesh-rig-qa.md)

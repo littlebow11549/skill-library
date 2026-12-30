@@ -126,7 +126,7 @@
 - [E60 反覆試玩、進場語言、同幀比對與離線影片驗收](notes/games/E60-playtest-loop.md)
 - [E61 程序植被、山岩、特效與倒影、街廓繪製順序及區塊驗證](notes/games/E61-code-made-nature.md)
 - [E62 三視圖分檔、像素驗證與 Tripo 接件](notes/games/E62-turnaround-slicing.md)
-- [E63 雙技能、隨機事件、最後一步接觸、高速拾取、無限模式、圖集與流星視野](notes/games/E63-dual-skills.md)
+- [E63 雙技能、隨機事件、最後一步接觸、高速拾取、無限模式、長按確認、圖集與流星視野](notes/games/E63-dual-skills.md)
 - [E52 氣氛素材圖集、光影遮罩與透明接縫驗收](notes/games/handoffs/2026-12-28-atmosphere-atlas-qa.md)
 - [E51 多尾多肢守護獸的截面驗數、零點修正及原地動作](notes/games/handoffs/2026-12-28-guardian-branch-count-rig.md)
 - [E50 核准高模減面、長衣分件、裝備握持與動作驗證](notes/games/handoffs/2026-12-28-welded-mesh-rig-qa.md)

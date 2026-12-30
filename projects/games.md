@@ -19,7 +19,7 @@
 | 直橫轉向、三段視角、手機安全區、航點留白、工具列伸縮與繪製幀間隔 | [E55 三段視角](../notes/games/E55-camera-modes.md) |
 | 多語字標、原件與圖案對位、手機長名稱和左右按鈕 | [E56 多語字標](../notes/games/E56-localized-title.md) |
 | 飛行聲場、衝刺疊加與姿勢保持、語音避讓、撞擊震動、分段震感與取消 | [E57 飛行聲場與淨空](../notes/games/E57-airflow.md) |
-| 雙技能冷卻、空中事件、護盾最後一步、拾取、密技榜單、慢速載圖、流星與航道遮擋 | [E63 雙技能與隨機事件](../notes/games/E63-dual-skills.md) |
+| 雙技能冷卻、空中事件、護盾最後一步、拾取、密技榜單、長按放手誤觸、慢速載圖、流星與航道遮擋 | [E63 雙技能與隨機事件](../notes/games/E63-dual-skills.md) |
 | 掠水尾流、重力飛沫、岸界、水面深度及動態畫布 | [E58 水面與地形遮擋](../notes/games/E58-water-depth.md) |
 | 開放圖資、地標投影、街廓批次、航圖、離線重試與授權 | [E59 開放圖資製作可飛行城市](../notes/games/E59-public-map.md) |
 | 模型像不像設計圖、收模型交件、反覆修模型 | [model-outline-check](../skills/model-outline-check/SKILL.md)，量不到質感，仍要看圖 | N01 N14 |

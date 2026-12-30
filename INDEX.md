@@ -129,7 +129,7 @@
 - [E30 角色互動、步頻、人形步態、衣襬與手肘變形](notes/games/handoffs/2026-12-22-library-pet-gestures.md)
 - [E49 SimReady 現成道具搜尋、減面與貼圖合批（研究）](notes/games/handoffs/2026-12-28-simready-props.md)
 
-- [E47 連續中斷的骨架混合與展示時序](notes/games/handoffs/2026-12-26-interrupted-animation-blends.md)
+- [E47 連續中斷、走跑接招、網格拉伸檢查與展示時序](notes/games/handoffs/2026-12-26-interrupted-animation-blends.md)
 - [E48 分段遭遇、清場與通路驗證](notes/games/handoffs/2026-12-27-horde-gates.md)
 
 - [E46 從目標畫面到遊戲內材質](notes/games/handoffs/2026-12-26-scene-match.md)

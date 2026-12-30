@@ -116,14 +116,14 @@
 
 ## 遊戲經驗筆記
 - [E53 特效逐項決策、版本複審、關節擠壓、穿插、角色分階光影、高解析材質、戰鬥流暢度、幀間隔採樣與實例裁切](notes/games/handoffs/2026-12-29-auditable-art-review.md)
-- [E54 高速自由飛行的鏡頭、地貌與實測、實際飛行與骨架對照](notes/games/E54-flight-camera-terrain.md)
-- [E55 三段視角、手機眼位、直式優先與裝置轉向複測、右上儀表與多語安全區](notes/games/E55-camera-modes.md)
+- [E54 高速自由飛行的鏡頭、地貌與實測、實際飛行與骨架對照、逐幀事件回放](notes/games/E54-flight-camera-terrain.md)
+- [E55 三段視角、手機眼位、直式優先與裝置轉向複測、右上儀表與多語安全區、小地圖淨距](notes/games/E55-camera-modes.md)
 - [E56 多語字標共用一件指定圖案與窄螢幕名稱驗證](notes/games/E56-localized-title.md)
-- [E57 飛行聲場、鏡頭與淨空、衝刺疊加與導航分流](notes/games/E57-airflow.md)
+- [E57 飛行聲場、鏡頭與淨空、衝刺疊加與導航分流、撞擊震動](notes/games/E57-airflow.md)
 - [E58 大場景水面覆蓋陸地的定位與複測、沿岸尾跡與入水衝量](notes/games/E58-water-depth.md)
 - [E59 開放圖資、手機街廓批次、鏡面可見性與幀時驗證、四城投影與航圖一致性](notes/games/E59-public-map.md)
 - [E60 反覆試玩改進的做法，與進遊戲後的語言規則](notes/games/E60-playtest-loop.md)
-- [E61 用程式長出樹、草、地面、石頭與爆發特效、避免花叢隨可見距離重排](notes/games/E61-code-made-nature.md)
+- [E61 用程式長出樹、草、地面、石頭與爆發特效、避免花叢隨可見距離重排、保留海面倒影](notes/games/E61-code-made-nature.md)
 - [E62 三視圖分檔、像素驗證與 Tripo 接件](notes/games/E62-turnaround-slicing.md)
 - [E52 氣氛素材圖集、光影遮罩與透明接縫驗收](notes/games/handoffs/2026-12-28-atmosphere-atlas-qa.md)
 - [E51 多尾多肢守護獸的截面驗數、零點修正及原地動作](notes/games/handoffs/2026-12-28-guardian-branch-count-rig.md)

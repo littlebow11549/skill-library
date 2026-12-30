@@ -18,3 +18,12 @@
 - 若逐幀擷取沒有即時音訊，按飛行時鐘記下每次事件、風壓、撞擊與水面接觸，再用原遊戲 Web Audio 節點離線重播。音訊與影像各自驗證長度和事件位置，揭露混音方式。
 
 《天際行者》檢查過 Chromium 加速、衝刺、轉向、第一人稱和低動態，三語 55 段於 Chromium、WebKit 檢查。自製 [速度線](https://github.com/littlebow11549/games/blob/claude/fervent-ride-4h0vjm/05_skybound_riders/js/velocity.js) 與 [導航](https://github.com/littlebow11549/games/blob/claude/fervent-ride-4h0vjm/05_skybound_riders/js/navigator.js)。聲音權利和生成授權由來源專案管理，不共享聲模。
+
+## 手機撞擊震動與真實受擊同步
+
+- 只在碰撞判定完成、確認實際受傷的事件呼叫一次。低飛擦過水面、近距離預警、無敵期、護盾與完美格擋要有單獨事件。不要在繪製迴圈重播。若碰撞結束關卡，結算頁保留末次脈衝，玩家離開或切背景就取消。
+- 觸控裝置先探測 `navigator.vibrate` 與頁面可見性，需先有使用者操作。可試 `[240,45,155,55,80]` 毫秒。三段依次減短，中間短停，總長 575 毫秒，應短於該遊戲的受擊保護。瀏覽器只能請求長度和節奏，實際力度取決於作業系統、馬達及使用者偏好。
+- 震動開關與音量分離，讓玩家可以試震。關閉時、暫停、全圖、離頁、切背景，使用 `navigator.vibrate(0)` 中止尚未結束的請求。缺 API 時隱藏選項，捕獲例外與 false 回傳，不阻斷操作。在不支援的瀏覽器沿用聲效與受擊提示。保留減少動態效果的選項。
+- 用瀏覽器記錄器驗證請求內容、先後和次數，再走公開入口把請求透傳給原生方法，兩者分開揭露。最後用真手機評估震感、勿擾和省電模式。減速、格擋和接近警告要在同一個物理步更新。碰撞時清除快取的接近距離，保護結束後立刻恢復偵測。
+
+《天際行者》自製 [事件實作](https://github.com/littlebow11549/games/blob/597b8c5ac0442ee48e43093486fb4f3237f1f1d1/05_skybound_riders/js/impact.js) · [瀏覽器驗證](https://github.com/littlebow11549/games/blob/0375e1ae6e6a7385c23b10d62212d7821a3ba532/game-library/records/skybound-r54-impact/record.json)。五種角色、兩入口、背景中止、護盾和 WebKit 無 API 降級均有測試。Chromium 公開站實際撞擊只呼叫一次並回傳 true，尚未驗證實體馬達。平台規格見 [MDN](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/vibrate)。

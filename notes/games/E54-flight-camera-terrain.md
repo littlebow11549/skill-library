@@ -29,3 +29,11 @@
 - 比較影片逐幀取實際 WebGL 和 HUD，逐幀存輸入、相機、碰撞及飛行事件。標明起點是否改變、實際輸出速率和哪一側的聲音。60 格動作檢視只能評動作，30 格遊戲擷取只能評呈現。測幀率另開正常 requestAnimationFrame，測試窗口中不截圖、不等像素回讀。
 
 《天際行者》五人動作及 90 Hz 畫面取樣已用 Node 測過，瀏覽器畫面使用 Chromium 軟體繪圖。實體手機效能另測。參照本專案自製的 [presentation.js](https://github.com/littlebow11549/games/blob/claude/fervent-ride-4h0vjm/05_skybound_riders/js/presentation.js) 和 [測試輸入](https://github.com/littlebow11549/games/blob/claude/fervent-ride-4h0vjm/05_skybound_riders/tests/motion-sequence.mjs)。素材授權隨原專案。
+
+## 用事件定位驗收幀
+
+1. 錄製時保存角色、初始位置、朝向、畫幅、品質、隨機種子、操作與事件。比較兩個版本時，先確認初始狀態一致。需要固定起點就明說，依版本換出發點的路線另列。
+2. 在每個物理子步紀錄事件。將首次包含該事件的畫面設為對照幀，取前一格、該格和保護期內的後續格。比對兩側的觸發時間、遮罩、速度與音訊。固定機位左右對照能找出正常播放時難以辨認的舊警告。
+3. 分享完整離線影片，再用分段時間、同位置截圖和可拖曳的中線說明差異。操作區要支援觸控、鍵盤和翻轉，下載網址需讀回核對來源指紋。保留原音的原速段和另標倍率的慢動作。驗收容器的實際總幀數、音訊長度和平均幀率，連續解碼至檔尾。
+
+《天際行者》用 Chromium WebGL 輸出 7 支、5,403 格。以 Chromium 及 WebKit 驗證 27 段的取樣畫面。片源為專案自製。[錄影方法](https://github.com/littlebow11549/games/blob/000fe8c72b60d8faa985f9ddd637436a7c9e960b/05_skybound_riders/tests/reel-r54.cjs) · [比對頁與時序](https://github.com/littlebow11549/games/blob/0375e1ae6e6a7385c23b10d62212d7821a3ba532/game-library/records/skybound-r54-reel-qa/record.json)。回放可驗事件，手機的持續效能另需在裝置上量測。

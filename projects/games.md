@@ -19,7 +19,7 @@
 | 多語字標、原件與圖案對位 | [E56 多語字標](../notes/games/E56-localized-title.md) |
 | 立體風聲、近障體感與固定步進錄影 | [E57 飛行聲場與淨空](../notes/games/E57-airflow.md) |
 | 水面誤覆、深度精度、飛行鏡位及動態畫布尺寸 | [E58 水面與地形遮擋](../notes/games/E58-water-depth.md) |
-| 開放地圖、真實街廓、手機視錐裁切與多指轉向、可飛行空間、資料來源及授權下載 | [E59 開放圖資製作可飛行城市](../notes/games/E59-public-map.md) |
+| 開放地圖、真實街廓、手機視錐裁切、幀時、動態畫質與多指轉向、可飛行空間、資料來源及授權下載 | [E59 開放圖資製作可飛行城市](../notes/games/E59-public-map.md) |
 | 模型像不像設計圖、收模型交件、反覆修模型 | [model-outline-check](../skills/model-outline-check/SKILL.md)，量不到質感，仍要看圖 | N01 N14 |
 | 反覆試玩改進、輪數上限、語言跟隨與切換 | [E60 試玩循環與語言規則](../notes/games/E60-playtest-loop.md) | |
 | 樹、草、地面、石頭與爆發粒子用程式做、密度與打光 | [E61 用程式長出自然物](../notes/games/E61-code-made-nature.md)，樹已試做一棵 | N11 N12 N13 |

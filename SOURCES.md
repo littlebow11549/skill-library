@@ -91,3 +91,7 @@
 ## model-outline-check　2026-12-30
 
 程式與說明為本庫自行撰寫。做法的起點是使用者提供的 [X 貼文](https://x.com/jamesda55049936/status/2137798269770076571)：讓 AI 用輪廓、差異圖、局部放大與多角度檢查來修模型。沒有複製貼文的程式或圖片。執行時需另裝 [OpenCV](https://opencv.org/license/)（Apache-2.0）與 NumPy（BSD-3-Clause），本庫不附帶。
+
+## game-toolbox　2026-12-30
+
+說明為本庫自行撰寫。使用者提供五個工具連結並指示研究、歸檔。開局做法參考 [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)（MIT）的公開說明，重新整理，沒有複製其代理、技能或程式。其他四款只整理官方頁面的事實。五款都沒有隨本庫附帶，也沒有安裝。各款授權見[工具細節](skills/game-toolbox/references/tools-2026-12-30.md)。

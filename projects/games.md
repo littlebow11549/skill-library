@@ -9,6 +9,7 @@
 
 | 要做的事 | 先讀 | 可用筆記 |
 |---|---|---|
+| **開新遊戲、大改版（鐵則，必查）** | [game-toolbox](../skills/game-toolbox/SKILL.md) 填一頁簡報與工具選用表，再接 [game-workflow](../skills/game-workflow/SKILL.md) | N01 |
 | 角色設計、三視圖 | [E14 三視圖、四視圖、非人型綁骨與動作驗收](../notes/games/handoffs/2026-12-22-t-pose.md)、[E42 法線參考](../notes/games/handoffs/2026-12-23-library-cel-normal-reference.md) | N01 N14 |
 | T 字三視原稿分檔、手指邊界與模型回傳 | [E62 三視圖分檔與 Tripo 接件](../notes/games/E62-turnaround-slicing.md) | |
 | 人形步態、支撐腳、衣襬、手肘變形與握把對位 | [E30 步頻、綁骨與蒙皮](../notes/games/handoffs/2026-12-22-library-pet-gestures.md)、[E47 連續中斷、走跑接招與網格拉伸檢查](../notes/games/handoffs/2026-12-26-interrupted-animation-blends.md)、[E50 無裂縫減面、單次綁骨與動作證據](../notes/games/handoffs/2026-12-28-welded-mesh-rig-qa.md) | — |
@@ -30,7 +31,7 @@
 | 通用 3D 道具、模型減面、圖集合批 | [E49 SimReady 素材庫（研究）](../notes/games/handoffs/2026-12-28-simready-props.md)、[threejs-gltf-loading](../skills/threejs-gltf-loading/SKILL.md)、[performance-optimization](../skills/performance-optimization/SKILL.md)、[E50 無裂縫減面、單次綁骨與動作證據](../notes/games/handoffs/2026-12-28-welded-mesh-rig-qa.md) | N22 |
 | 環境動態、拖尾 | [threejs-aaa-vfx-builder](../skills/threejs-aaa-vfx-builder/SKILL.md) | N11 N12 N13 |
 | 遊戲介面、HUD、背包 | [E40 角色對話與雙方喊招](../notes/games/handoffs/2026-12-22-library-speech-layer.md)、[threejs-game-ui-designer](../skills/threejs-game-ui-designer/SKILL.md)、[game-ui-art](../skills/ui-craft/references/game-ui-art.md)、[mobile-viewport](../skills/ui-craft/references/mobile-viewport.md) | N02 N16 N19 · [E13 多語重整](../notes/games/handoffs/2026-12-22-theme-controls.md) |
-| 音效、配樂 | [E32 音效搜尋](../notes/games/handoffs/2026-12-22-library-sound-sources.md) | N07 |
+| 音效、配樂 | [E32 音效搜尋](../notes/games/handoffs/2026-12-22-library-sound-sources.md)、[本機配樂 ACE-Step](../skills/game-toolbox/references/tools-2026-12-30.md) | N07 |
 | 給 GPT 的美術需求 | [素材設計鐵則](https://github.com/littlebow11549/games/blob/HEAD/AGENTS.md)、[製作流程](https://github.com/littlebow11549/games/blob/HEAD/docs/GAME_DEV_PROCESS.md) | N01 N14 N15 |
 | 效能 | [performance-optimization](../skills/performance-optimization/SKILL.md) | N12 N22 |
-| 換引擎、裝新工具 | [E41 工具對照](../notes/games/handoffs/2026-12-23-library-oss-game-stack.md) | — |
+| 換引擎、裝新工具 | [game-toolbox](../skills/game-toolbox/SKILL.md)、[E41 工具對照](../notes/games/handoffs/2026-12-23-library-oss-game-stack.md) | — |

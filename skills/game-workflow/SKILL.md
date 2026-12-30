@@ -5,6 +5,8 @@ description: 在本 games repo 製作、修改、評測或驗收任何遊戲（�
 
 # Game workflow（games repo）
 
+**新遊戲鐵則**　開新遊戲或大改版，先用 [game-toolbox](../game-toolbox/SKILL.md) 填一頁簡報與工具選用表，再往下做。
+
 **LIB-01 永久共用遊戲技能庫鐵則（全遊戲、新作、新對話及所有部門）**　每次接手先讀 [共用技能庫](https://github.com/littlebow11549/games/blob/HEAD/game-library/README.md) 與 [查閱及歸檔流程](../game-library/SKILL.md)，以遊戲及任務關鍵字執行 `python3 game-library/library.py find "關鍵字"`，再按部門查閱適用原件。每次收到範例、圖片、影片、連結、GitHub 技能或可重用做法，當次就歸檔、索引、驗證並同步至 littlebow11549/games 預設分支，交接寫明已採用項目、遠端提交與缺件。保留舊版本與來源，禁止在公開倉庫放入私人資料、密鑰或無權公開的檔案。取不到原件須記錄缺口與已知設計重點，不可把摘要當成原檔。
 
 **[LIB-02～10 技能採用鐵則](../../notes/games/ADOPTION.md)**　所有遊戲開工、接手或返工，先查[逐作紀錄](../../notes/games/USAGE.md)與核准範例。適用時主動採用，不等玩家提醒。工單記錄用途或未用原因，新收件逐作評估，交接更新缺口及證據。發版前複驗，未驗不得宣稱已套用。

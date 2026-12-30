@@ -14,7 +14,7 @@
 | T 字三視原稿分檔、手指邊界與模型回傳 | [E62 三視圖分檔與 Tripo 接件](../notes/games/E62-turnaround-slicing.md) | |
 | 人形步態、支撐腳、衣襬、手肘變形與握把對位 | [E30 步頻、綁骨與蒙皮](../notes/games/handoffs/2026-12-22-library-pet-gestures.md)、[E47 連續中斷、走跑接招與網格拉伸檢查](../notes/games/handoffs/2026-12-26-interrupted-animation-blends.md)、[E50 無裂縫減面、單次綁骨與動作證據](../notes/games/handoffs/2026-12-28-welded-mesh-rig-qa.md) | — |
 | 多尾、多肢、飛行與縮殼守護獸 | [E51 截面驗數、零點局部修正與骨架驗收](../notes/games/handoffs/2026-12-28-guardian-branch-count-rig.md)、[E50 焊接減面](../notes/games/handoffs/2026-12-28-welded-mesh-rig-qa.md) | — |
-| 特效檢視與版本複審、關節擠壓、穿插、角色分階光影、高解析材質、戰鬥流暢度、幀間隔採樣與實例裁切 | [E53 檢視與匯出流程](../notes/games/handoffs/2026-12-29-auditable-art-review.md) |
+| 特效檢視與版本複審、關節擠壓、穿插、角色分階光影、高解析材質、臉手分區與遠景模型、戰鬥流暢度、幀間隔採樣與實例裁切 | [E53 檢視與匯出流程](../notes/games/handoffs/2026-12-29-auditable-art-review.md) |
 | 自由飛行、地表分級、姿態跳變、物理時鐘、逐幀錄影與互動回放 | [E54 自由飛行](../notes/games/E54-flight-camera-terrain.md) |
 | 直橫轉向、三段視角、手機安全區、小地圖外框與航點留白 | [E55 三段視角](../notes/games/E55-camera-modes.md) |
 | 多語字標、原件與圖案對位、手機長名稱和左右按鈕 | [E56 多語字標](../notes/games/E56-localized-title.md) |

@@ -121,7 +121,7 @@
 - [E56 多語字標共用一件指定圖案](notes/games/E56-localized-title.md)
 - [E57 飛行聲場、鏡頭與淨空](notes/games/E57-airflow.md)
 - [E58 大場景水面覆蓋陸地的定位與複測](notes/games/E58-water-depth.md)
-- [E59 開放圖資製作可飛行城市的驗證方式](notes/games/E59-public-map.md)
+- [E59 開放圖資、手機街廓批次與鏡面可見性驗證](notes/games/E59-public-map.md)
 - [E60 反覆試玩改進的做法，與進遊戲後的語言規則](notes/games/E60-playtest-loop.md)
 - [E52 氣氛素材圖集、光影遮罩與透明接縫驗收](notes/games/handoffs/2026-12-28-atmosphere-atlas-qa.md)
 - [E51 多尾多肢守護獸的截面驗數、零點修正及原地動作](notes/games/handoffs/2026-12-28-guardian-branch-count-rig.md)

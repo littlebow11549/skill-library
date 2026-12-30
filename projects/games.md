@@ -18,7 +18,7 @@
 | 多語字標、原件與圖案對位 | [E56 多語字標](../notes/games/E56-localized-title.md) |
 | 立體風聲、近障體感與固定步進錄影 | [E57 飛行聲場與淨空](../notes/games/E57-airflow.md) |
 | 水面誤覆、深度精度、飛行鏡位及動態畫布尺寸 | [E58 水面與地形遮擋](../notes/games/E58-water-depth.md) |
-| 開放地圖、真實街廓、可飛行空間、資料來源及授權下載 | [E59 開放圖資製作可飛行城市](../notes/games/E59-public-map.md) |
+| 開放地圖、真實街廓、手機視錐裁切與多指轉向、可飛行空間、資料來源及授權下載 | [E59 開放圖資製作可飛行城市](../notes/games/E59-public-map.md) |
 | 模型像不像設計圖、收模型交件、反覆修模型 | [model-outline-check](../skills/model-outline-check/SKILL.md)，量不到質感，仍要看圖 | N01 N14 |
 | 反覆試玩改進、輪數上限、語言跟隨與切換 | [E60 試玩循環與語言規則](../notes/games/E60-playtest-loop.md) | |
 | 招式、命中、首領演出 | [E44 證據式製作](../notes/games/handoffs/2026-12-24-library-mengto-method.md)、[game-feel](../skills/game-feel/SKILL.md)、[evidence-method](../skills/ui-craft/references/evidence-method.md) | N03 N04 N05 N06 N24 · [E47 中斷混合](../notes/games/handoffs/2026-12-26-interrupted-animation-blends.md) |

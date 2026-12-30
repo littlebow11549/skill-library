@@ -9,3 +9,11 @@
 5. **分開檔案測試和效能測試**。確認每份下載連結都不重複，實際下載後逐位元組比對。模擬網址的攔截器未必接得到瀏覽器的下載程序，可另用本機 HTTP 對打包成品試點。一般入口不應多取對照資料。選用入口記錄壓縮位元組、模型數、實際幀時、GPU 與記憶體。軟體 WebGL 可以測錯誤及鏡位，保留實機長測項目。
 
 [案例與資料格式](https://github.com/littlebow11549/games/blob/dcb11393643631554d7c02807dfe3e72d8e7af1e/05_skybound_riders/tools/taipei/DATA.md) · [控制與碰撞](https://github.com/littlebow11549/games/blob/dcb11393643631554d7c02807dfe3e72d8e7af1e/05_skybound_riders/tests/geography.mjs) · [介面及資料](https://github.com/littlebow11549/games/blob/dcb11393643631554d7c02807dfe3e72d8e7af1e/05_skybound_riders/tests/streets.cjs) · [鏡位表產生](https://github.com/littlebow11549/games/blob/dcb11393643631554d7c02807dfe3e72d8e7af1e/05_skybound_riders/tests/scene-survey.cjs)
+
+## 手機城市的可見性與飛行測試
+
+2026-12-30　以 Three.js 實作測試。來源為[原創專案的測試](https://github.com/littlebow11549/games/tree/claude/fervent-ride-4h0vjm/05_skybound_riders/tests)。僅記錄可重用方法，圖資與影片均未轉載。
+
+- 每種街廓材質共用一個可增長的實例緩衝，先判斷街區包圍盒，只有跨越視錐邊界的街區再檢查建物。碰撞查詢獨立。水面有鏡頭反射時保留兩個視錐的聯集。以物件八角逐點對照，測直橫向、快速回頭和鏡面。三處低階直向街廓合計測得 137 次提交降至 6 次，未量測實體手機幀率。
+- 路樹依地圖格固定亂數種子並快取種植結果，格子出入視距時同步重建碰撞索引。來回跨越格線後比對冷啟動的全部實例及碰撞，不可只驗數量。
+- 分開量測場景更新、固定像素同步繪製和自然更新間隔。同步讀像素會阻塞管線，限測試用。比較不同裝置前應記錄實際緩衝尺寸及 GPU。手機保留搖桿觸點，再用第二觸點按技能，用 pointerdown 避免次觸點沒有 click。轉向後比對技能剩餘秒數、位置及鏡頭，並確認釋放舊觸點。

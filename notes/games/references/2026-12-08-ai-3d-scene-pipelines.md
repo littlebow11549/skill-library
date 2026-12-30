@@ -63,6 +63,7 @@
 - `create-game-assets`：美術風格指南、資產品質檢查、3D 由概念到遊戲的流程（含碰撞用簡化代理模型、LOD、GLB）。
 - `level-design`、`camera-systems`、`game-feel`、`performance-optimization`。
 - 安裝前已掃描，沒有網路或執行外部指令的程式碼；`create-game-assets/scripts/` 只依賴 Pillow。
+- 2026-12-30 再查：已增為 82 項左右，新增的 game-loop 重點收在 [E60](../E60-playtest-loop.md)，其餘沒有新增安裝。
 - 這套技能沒有 Blender 建模、Tripo 等 AI 3D 生成、HD-2D 的內容，這部分仍依本筆記的流程 A～C。
 
 ## 追加：用程式碼做 3D 影片的技能 nano-code2video（2026-12-25）

@@ -1,6 +1,6 @@
 # 技能總索引
 
-共 70 個技能。設計類先從[專案查表](README.md)找，這裡用來找特定工具或引擎。
+共 71 個技能。設計類先從[專案查表](README.md)找，這裡用來找特定工具或引擎。
 每個技能的使用條件寫在它自己的 `SKILL.md`。來源與授權見 [SOURCES.md](SOURCES.md)。
 
 ## 設計與介面（1）
@@ -17,7 +17,7 @@
 | [character-motion-rabbit](skills/character-motion-rabbit/SKILL.md) | 人物與吉祥物連續動畫 |
 | [cms-scaffold](skills/cms-scaffold/SKILL.md) | 開新的 CMS 版本、換語言檢查 |
 
-## 遊戲流程與總庫（4）
+## 遊戲流程與總庫（5）
 
 | 技能 | 用途 |
 |---|---|
@@ -25,6 +25,7 @@
 | [game-library](skills/game-library/SKILL.md) | games 專用收件與查詢，在 games 專案內使用 |
 | [scene-review](skills/scene-review/SKILL.md) | 場景取景與同場景複測 |
 | [game-3d-scene-qa](skills/game-3d-scene-qa/SKILL.md) | 3D 場景製作、近景與環境動態、自由鏡頭 24 鏡位、20 項量測與真機驗收。附[單頁離線工具](skills/game-3d-scene-qa/scene-review.html)和[取樣說明](skills/game-3d-scene-qa/references/measurement.md) |
+| [model-outline-check](skills/model-outline-check/SKILL.md) | 立體模型對照設計圖：輪廓重合度、差異圖、局部放大與改版前後比較 |
 
 ## 遊戲設計、手感與美術（10）
 
@@ -121,6 +122,7 @@
 - [E57 飛行聲場、鏡頭與淨空](notes/games/E57-airflow.md)
 - [E58 大場景水面覆蓋陸地的定位與複測](notes/games/E58-water-depth.md)
 - [E59 開放圖資製作可飛行城市的驗證方式](notes/games/E59-public-map.md)
+- [E60 反覆試玩改進的做法，與進遊戲後的語言規則](notes/games/E60-playtest-loop.md)
 - [E52 氣氛素材圖集、光影遮罩與透明接縫驗收](notes/games/handoffs/2026-12-28-atmosphere-atlas-qa.md)
 - [E51 多尾多肢守護獸的截面驗數、零點修正及原地動作](notes/games/handoffs/2026-12-28-guardian-branch-count-rig.md)
 - [E50 核准高模的無裂縫減面、單次綁骨與動作證據](notes/games/handoffs/2026-12-28-welded-mesh-rig-qa.md)

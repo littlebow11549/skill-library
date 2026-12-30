@@ -87,3 +87,7 @@
 ## game-3d-scene-qa 1.0　2026-12-29
 
 使用者提交 `game-3d-scene-qa.zip` 並指示依 LIB-01 存入共用庫，供各遊戲及部門共用。原封裝 SHA-256 為 `cdb4c7194698b4848034dc6edf77e8fd3ef6a2d9f3189568da528ba3e765d397`，原封包解開的 13 個檔案逐位元組保留於[技能目錄](skills/game-3d-scene-qa/SKILL.md)。沿用提供者授權，未另授權轉授。附帶的練武場、街頭及森林測量均為過往軟體渲染參考，無個人資料、圖片或影片。Node 內附測試已執行，另測 free、fixed、scroll 的建立和缺證據判斷。硬體幀率仍需各案另測。
+
+## model-outline-check　2026-12-30
+
+程式與說明為本庫自行撰寫。做法的起點是使用者提供的 [X 貼文](https://x.com/jamesda55049936/status/2137798269770076571)：讓 AI 用輪廓、差異圖、局部放大與多角度檢查來修模型。沒有複製貼文的程式或圖片。執行時需另裝 [OpenCV](https://opencv.org/license/)（Apache-2.0）與 NumPy（BSD-3-Clause），本庫不附帶。

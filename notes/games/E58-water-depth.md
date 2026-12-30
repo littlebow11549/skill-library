@@ -9,3 +9,11 @@
 5. **保存原始結果**。取景表與無 HUD 實拍、操作中的 HUD、遮擋診斷、碰撞資料及逐幀耗時各自保存。軟體繪圖的通過只證明該環境下的回歸，不代替實機前景量測、10 分鐘長測或人工美術核定。
 
 [案例測試](https://github.com/littlebow11549/games/blob/8ce2382258348b6e5187e5c82986159c3438beea/05_skybound_riders/tests/water.cjs)　·　[自由鏡頭取樣](https://github.com/littlebow11549/games/blob/8ce2382258348b6e5187e5c82986159c3438beea/05_skybound_riders/tests/scene-survey.cjs)
+
+## 掠水、撞水與離岸
+
+先問所在位置是否有可接觸的水，再量離當地水面的淨高。湖泊與瀑布上游可能高於海平面，海岸和乾地不可只用同一個 Y 值判斷。平掠時按高度及相對速度分配阻力與雙側尾流，轉彎調整兩邊強度。大角度入水另外記下接觸前的法向速度、位置與事件序號，只在第一次接觸觸發撞擊、反彈和聲音。離水有足夠淨空後再準備下一次接觸。
+
+飛沫沿拋物線，落回水面時終止。樣本保留世界座標，角色轉向後舊尾跡仍留在原位。採用路徑快取及視距分級，靠岸重新確認水域，落在陸地的水花和海沫需要剔除。連續測靜止、平掠、急轉、抬升、俯衝、上游、乾岸、不同高度與降低動態。除了看截圖，要比較 30、60、90 Hz 下事件次數、反彈方向、耗損及離水時間。
+
+專案自製 [水面物理](https://github.com/littlebow11549/games/blob/claude/fervent-ride-4h0vjm/05_skybound_riders/js/waterskim.js) 及 [岸界測試](https://github.com/littlebow11549/games/blob/claude/fervent-ride-4h0vjm/05_skybound_riders/tests/skim.mjs) 在《天際行者》實測，並以軟體 WebGL 目視。僅供遊戲近似，不作真實水動力計算。

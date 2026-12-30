@@ -117,7 +117,7 @@
 ## 遊戲經驗筆記
 - [E53 特效逐項決策、版本複審、關節擠壓、穿插、角色分階光影、高解析材質、戰鬥流暢度、幀間隔採樣與實例裁切](notes/games/handoffs/2026-12-29-auditable-art-review.md)
 - [E54 高速自由飛行的鏡頭、地貌與實測](notes/games/E54-flight-camera-terrain.md)
-- [E55 三段視角、手機眼位、觸控與轉向複測](notes/games/E55-camera-modes.md)
+- [E55 三段視角、手機眼位、直式優先與裝置轉向複測](notes/games/E55-camera-modes.md)
 - [E56 多語字標共用一件指定圖案與窄螢幕名稱驗證](notes/games/E56-localized-title.md)
 - [E57 飛行聲場、鏡頭與淨空](notes/games/E57-airflow.md)
 - [E58 大場景水面覆蓋陸地的定位與複測](notes/games/E58-water-depth.md)

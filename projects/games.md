@@ -15,7 +15,7 @@
 | 多尾、多肢、飛行與縮殼守護獸 | [E51 截面驗數、零點局部修正與骨架驗收](../notes/games/handoffs/2026-12-28-guardian-branch-count-rig.md)、[E50 焊接減面](../notes/games/handoffs/2026-12-28-welded-mesh-rig-qa.md) | — |
 | 特效檢視與版本複審、關節擠壓、穿插、角色分階光影、高解析材質、戰鬥流暢度、幀間隔採樣與實例裁切 | [E53 檢視與匯出流程](../notes/games/handoffs/2026-12-29-auditable-art-review.md) |
 | 低空高速飛行、追尾鏡頭、地表分級與三角數對照 | [E54 自由飛行](../notes/games/E54-flight-camera-terrain.md) |
-| 第一人稱眼位、頭後、全身三視角切換與手機轉向觸控 | [E55 三段視角](../notes/games/E55-camera-modes.md) |
+| 第一人稱眼位、頭後、全身三視角切換、直式優先與手機轉向觸控 | [E55 三段視角](../notes/games/E55-camera-modes.md) |
 | 多語字標、原件與圖案對位、手機長名稱和左右按鈕 | [E56 多語字標](../notes/games/E56-localized-title.md) |
 | 立體風聲、近障體感與固定步進錄影 | [E57 飛行聲場與淨空](../notes/games/E57-airflow.md) |
 | 水面誤覆、深度精度、飛行鏡位及動態畫布尺寸 | [E58 水面與地形遮擋](../notes/games/E58-water-depth.md) |

@@ -117,7 +117,7 @@
 ## 遊戲經驗筆記
 - [E53 特效逐項決策、版本複審、關節擠壓、穿插、角色分階光影、高解析材質、戰鬥流暢度、幀間隔採樣與實例裁切](notes/games/handoffs/2026-12-29-auditable-art-review.md)
 - [E54 高速自由飛行的鏡頭、地貌與實測](notes/games/E54-flight-camera-terrain.md)
-- [E55 三段視角、觸控及轉向](notes/games/E55-camera-modes.md)
+- [E55 三段視角、手機眼位、觸控與轉向複測](notes/games/E55-camera-modes.md)
 - [E56 多語字標共用一件指定圖案](notes/games/E56-localized-title.md)
 - [E57 飛行聲場、鏡頭與淨空](notes/games/E57-airflow.md)
 - [E58 大場景水面覆蓋陸地的定位與複測](notes/games/E58-water-depth.md)
@@ -127,7 +127,7 @@
 - [E62 三視圖分檔、像素驗證與 Tripo 接件](notes/games/E62-turnaround-slicing.md)
 - [E52 氣氛素材圖集、光影遮罩與透明接縫驗收](notes/games/handoffs/2026-12-28-atmosphere-atlas-qa.md)
 - [E51 多尾多肢守護獸的截面驗數、零點修正及原地動作](notes/games/handoffs/2026-12-28-guardian-branch-count-rig.md)
-- [E50 核准高模的無裂縫減面、單次綁骨與動作證據](notes/games/handoffs/2026-12-28-welded-mesh-rig-qa.md)
+- [E50 核准高模減面、長衣分件、裝備握持與動作驗證](notes/games/handoffs/2026-12-28-welded-mesh-rig-qa.md)
 - [E30 角色互動、步頻、人形步態、衣襬與手肘變形](notes/games/handoffs/2026-12-22-library-pet-gestures.md)
 - [E49 SimReady 現成道具搜尋、減面與貼圖合批（研究）](notes/games/handoffs/2026-12-28-simready-props.md)
 

@@ -10,7 +10,7 @@
 | 要做的事 | 先讀 | 可用筆記 |
 |---|---|---|
 | 角色設計、三視圖 | [E14 三視圖、四視圖、非人型綁骨與動作驗收](../notes/games/handoffs/2026-12-22-t-pose.md)、[E42 法線參考](../notes/games/handoffs/2026-12-23-library-cel-normal-reference.md) | N01 N14 |
-| 人形步態、支撐腳、衣襬與手肘變形 | [E30 步頻、綁骨與蒙皮](../notes/games/handoffs/2026-12-22-library-pet-gestures.md)、[E47 連續中斷與骨架混合](../notes/games/handoffs/2026-12-26-interrupted-animation-blends.md)、[E50 無裂縫減面、單次綁骨與動作證據](../notes/games/handoffs/2026-12-28-welded-mesh-rig-qa.md) | — |
+| 人形步態、支撐腳、衣襬與手肘變形 | [E30 步頻、綁骨與蒙皮](../notes/games/handoffs/2026-12-22-library-pet-gestures.md)、[E47 連續中斷、走跑接招與網格拉伸檢查](../notes/games/handoffs/2026-12-26-interrupted-animation-blends.md)、[E50 無裂縫減面、單次綁骨與動作證據](../notes/games/handoffs/2026-12-28-welded-mesh-rig-qa.md) | — |
 | 多尾、多肢、飛行與縮殼守護獸 | [E51 截面驗數、零點局部修正與骨架驗收](../notes/games/handoffs/2026-12-28-guardian-branch-count-rig.md)、[E50 焊接減面](../notes/games/handoffs/2026-12-28-welded-mesh-rig-qa.md) | — |
 | 特效檢視與版本複審、關節擠壓、穿插、角色分階光影、高解析材質、戰鬥流暢度、幀間隔採樣與實例裁切 | [E53 檢視與匯出流程](../notes/games/handoffs/2026-12-29-auditable-art-review.md) |
 | 低空高速飛行、追尾鏡頭、地表分級與三角數對照 | [E54 自由飛行](../notes/games/E54-flight-camera-terrain.md) |
